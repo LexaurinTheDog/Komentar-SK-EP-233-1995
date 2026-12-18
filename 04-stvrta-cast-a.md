@@ -122,6 +122,11 @@ Zákon kladie zvýšené formálne požiadavky na doručovanie príkazu platite�
 >
 > *(5) Platiteľ mzdy je povinný oznámiť exekútorovi, ktorý vydal exekučný príkaz na vykonanie exekúcie zrážkami zo mzdy zamestnanca, skutočnosť, že zamestnankyňa nastúpila na materskú dovolenku alebo že zamestnanec alebo zamestnankyňa nastúpila na rodičovskú dovolenku, ako aj ukončenie čerpania tejto dovolenky, a ktorá pobočka Sociálnej poisťovne bude vyplácať materské.*
 
+**Judikatúra ÚS SR — § 67**
+
+- <a name="jud-us-203831f3-37de-487b-8b43-d661e3e296a6"></a>*ÚS SR* [I. ÚS 268/2022](https://www.ustavnysud.sk/docDownload/203831f3-37de-487b-8b43-d661e3e296a6#page=8) — 2022-05-12, bod 29, s. 8 · [karta rozhodnutia](judikatura/US-SR-2022-1.US.268.2022.1.md)
+  > „Zmyslom § 67 Exekučného poriadku je potenciálne výrazné urýchlenie vykonania exekúcie.“
+
 **Výklad:**
 
 Kým príkaz na začatie exekúcie podľa § 66 má len blokačný (zabezpečovací) účinok, exekučný príkaz je úkonom, ktorým exekútor prikazuje platiteľovi mzdy skutočne vyplácať zrazené sumy priamo exekútorovi. Zákon viaže jeho vydanie na uplynutie lehoty na podanie návrhu na zastavenie exekúcie s odkladným účinkom, prípadne na doručenie zamietavého súdneho rozhodnutia o takomto návrhu — ide o procesnú poistku, ktorá zabraňuje výplate zrazených súm v čase, keď ešte hrozí zastavenie exekúcie.

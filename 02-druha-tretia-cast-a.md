@@ -496,6 +496,11 @@ Dôsledky nepodania alebo neúspechu žaloby sú zrkadlové (odsek 6) — ak zly
 >
 > *(3) Ak záväzok v notárskej zápisnici podľa odseku 2 písm. c) vznikol z právneho úkonu, predmetom ktorého bolo poskytnutie peňažných prostriedkov, môže sa exekúcia týkať iba sumy predstavujúcej poskytnuté peňažné prostriedky a úrokov z omeškania. Inak sa záväzok v notárskej zápisnici nemôže týkať zmluvných pokút.*
 
+**Judikatúra ÚS SR — § 45**
+
+- <a name="jud-us-f427aca5-c8bb-41bb-8e2a-9851fd822d27"></a>*ÚS SR* [III. ÚS 429/2022](https://www.ustavnysud.sk/docDownload/f427aca5-c8bb-41bb-8e2a-9851fd822d27#page=4) — 2022-10-11, bod 14, s. 4 · [karta rozhodnutia](judikatura/US-SR-2022-3.US.429.2022.2.md) · Historická citácia. Overte rozhodné znenie predpisu ([Slov-Lex ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/1995/233/20211201.html#paragraf-45)).
+  > „Účelom normy obsiahnutej v § 45 ods. 1 Exekučného poriadku nie je definovať podmienky vzniku akéhokoľvek nároku.“
+
 **Výklad:**
 
 Exekučný titul je hmotnoprávnym aj procesným základom celej exekúcie — bez neho niet exekúcie. Základnou kategóriou je vykonateľné súdne rozhodnutie (odsek 1), no zákon vedome pripúšťa širokú škálu ďalších titulov (odsek 2), aby exekučný poriadok pokryl celú šírku vykonateľných aktov vznikajúcich mimo súdneho konania — unijné rozhodnutia, cudzie exekučné tituly, notárske zápisnice so súhlasom s vykonateľnosťou (tzv. exekučné notárske zápisnice), rozhodcovské nálezy, rozhodnutia o dedičstve, akty verejnej správy vrátane blokov na pokutu, daňové a poistné výkazy nedoplatkov, ako aj procesné akty vzniknuté priamo v rámci samotnej exekúcie — upovedomenie o zastavení s výzvou na úhradu trov (písm. k)), právoplatné upovedomenie o uložení donucovacieho opatrenia (písm. l)) a upovedomenie o zastavení starej exekúcie s paušálnymi trovami (písm. m)). Posledné tri kategórie ukazujú, že sám exekučný poriadok generuje nové exekučné tituly z vlastných procesných aktov, čo zjednodušuje vymáhanie súvisiacich nárokov bez potreby nového súdneho konania.
