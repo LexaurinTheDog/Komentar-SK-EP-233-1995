@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 233/1995 Z. z., Exekučný poriadok
 
+[Výber z judikatúry ÚS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Komentár k zákonu č. 233/1995 Z. z., Exekučný poriadok
 - [01-prva-druha-cast-a.md](01-prva-druha-cast-a.md) — Prvá časť a Druhá časť, Prvá hlava (I.) — Základné ustanovenia, Súdny exekútor a exekútorský úrad, I. (§ 1 – § 28)
 - [02-druha-tretia-cast-a.md](02-druha-tretia-cast-a.md) — Druhá časť (II.–III.) a Tretia časť, I. — Zastupovanie a zamestnanci súdneho exekútora, Exekučná činnosť, I. (§ 29 – § 52)
