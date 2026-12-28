@@ -66,6 +66,15 @@ Formou rozhodovania je spravidla uznesenie, pričom odvolanie je prípustné len
 
 Odsek 5 kladie osobitný dôraz na odôvodnenosť zastavenia exekúcie: dôvod zastavenia musí byť uvedený priamo vo výroku uznesenia, a to rovnako aj v prípade, že exekúciu zastavuje sám exekútor upovedomením (nie súd rozhodnutím).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Oboer/7/2025](https://obcan.justice.sk/content/public/item/833b5907-413a-46da-80e1-5e53a6ecbe14) — 20. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Oboer-7-2025.md)
+  > „Novela Exekučného poriadku vykonaná zákonom č. 2/2017 Z. z. modifikovala spôsobilý predmet dovolania ako jednej z objektívnych podmienok jeho prípustnosti tak, že vylúčila prípustnosť dovolania voči uzneseniam vydaným v exekučnom konaní. V prechodnom ustanovení vo vzťahu k opravným konaniam, teda ani k dovolaciemu konaniu, neurčila žiadne pravidlo. Je preto potrebné vychádzať z princípu jej okamžitej aplikability.“
+- *NSS SR* [1Svk/66/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 3. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-66-2022.md)
+  > „V tomto prípade je Exekučný poriadok osobitným predpisom, ktorý napĺňa predikciu všeobecnej úpravy § 419 CSP, ktorý stanovuje prípustnosť dovolania proti rozhodnutiu odvolacieho súdu iba tam, kde to zákon pripúšťa.“
+  >
+  > „Ustanovenie § 202 ods. 4 Exekučného poriadku celkom jednoznačne a bezpodmienečne stanovuje, že dovolanie proti uzneseniu vydanému v exekučnom konaní, o ktoré v danej veci ide, nie je prípustné.“
+
 ### § 203 — Vypočutie
 
 > **§ 203**
@@ -522,6 +531,11 @@ Osobitne je vyzdvihnuté zavinené spôsobenie prieťahov v exekučnom alebo dis
 
 Odsek 2 zavádza kvalifikovanú skutkovú podstatu „závažného" disciplinárneho previnenia, ktorej naplnenie závisí od súhrnu okolností (povaha porušenej povinnosti, spôsob konania, miera zavinenia, opakovanie, iné priťažujúce okolnosti) posudzovaných v ich vzájomnej súvislosti — ide o neurčitý právny pojem ponechávajúci priestor pre individuálne posúdenie disciplinárnym senátom. Zákon však aj tu pridáva jednu konkrétnu, automaticky kvalifikovanú skutkovú podstatu: nezaplatenie právoplatne uloženej peňažnej pokuty v určenej lehote sa vždy považuje za závažné disciplinárne previnenie, čím sa posilňuje vynútiteľnosť už uložených sankcií.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/6/2025](https://obcan.justice.sk/content/public/item/0366225e-5b0d-456b-bc8d-228463d19816) — 11. 2. 2026, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-6-2025.md)
+  > „V dôsledku toho sú jej skutky uvedené v bodoch 1, 2, 3, 5, 6 a 8 tohto rozhodnutia disciplinárnymi previneniami v zmysle § 220 ods. 1 Exekučného poriadku, pričom vo vzťahu k týmto skutkom neboli zistené také okolnosti, ktoré by odôvodňovali ich kvalifikáciu ako závažné disciplinárne previnenia podľa § 220 ods. 2 Exekučného poriadku. V bodoch 4 a 7 tohto rozhodnutia boli skutky disciplinárne obvinenej vyhodnotené ako závažné disciplinárne previnenia podľa § 220 ods. 1, § 220 ods. 2 Exekučného poriadku v spojení s § 29 ods. 12 Exekučného poriadku, ktoré uvedený skutok vyslovene označuje za závažný, pričom tieto skutky vyhodnotil disciplinárny senát ako pokračovacie disciplinárne previnenia (§ 122 ods. 10 Trestného zákona v spojení s § 222c ods. 1 Exekučného poriadku, viď bližšie bod 39 a 41 tohto rozhodnutia).“
+
 ### § 221 — Disciplinárne opatrenia
 
 > **§ 221**
@@ -541,6 +555,12 @@ Zákon rozlišuje dva sankčné stupne zodpovedajúce rozlíšeniu previnenia a 
 Odsek 3 predstavuje kogentnú (viazanú) sankciu za opakované porušenie konkrétneho ustanovenia (§ 57 ods. 2), kde disciplinárny senát nemá voľnú úvahu medzi celým katalógom opatrení, ale je obmedzený len na peňažnú pokutu podľa odseku 2 písm. b) alebo zbavenie funkcie podľa písm. c) — zákonodarca tak vopred vylučuje miernejšie sankcie za opakované porušenie tejto konkrétnej povinnosti.
 
 Zverejňovacia povinnosť komory (odsek 4) je prejavom verejného záujmu na informovanosti o disciplinárnej minulosti exekútorov, časovo obmedzená len do okamihu zahladenia disciplinárneho postihu podľa § 228f — po zahladení sa už na exekútora hľadí, akoby postihnutý nebol, a zverejnená informácia sa preto odstraňuje.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/11/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 3. 4. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-11-2022.md)
+  > „Pri ukladaní disciplinárneho opatrenia postupoval disciplinárny senát podľa § 221 ods. 1 Exekučného poriadku v znení účinnom do 30.11.2021, teda s ohľadom na moment spáchania skutku (teda od 14.11.2014 do 29.12.2020), pričom nebral do úvahy neskoršiu právnu úpravu, ktorá bola pre disciplinárne obvineného nevýhodnejšia (§ 221 ods. 1 Exekučného poriadku v znení účinnom od 01.12.2021).“
+  *Poznámka:* Znenie § 221 ods. 1 účinné do 30. 11. 2021 umožňovalo uložiť pokarhanie, písomné pokarhanie alebo pokutu do 330 eur; súčasné znenie je prísnejšie.
 
 ### § 222 — Pozastavenie výkonu funkcie exekútora
 

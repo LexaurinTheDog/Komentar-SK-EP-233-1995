@@ -46,6 +46,11 @@ Odsek 3 spája bezprieťahovosť konania s personálnym a materiálnym vybavení
 
 Odseky 12 a 13 spájajú porušenie poukazovacej povinnosti so závažným disciplinárnym previnením a dávajú oprávnenému procesný nástroj — návrh na uloženie povinnosti poukázať prostriedky súdnym rozhodnutím s krátkou trojdňovou lehotou na splnenie po právoplatnosti. Táto úprava reaguje na prax, keď exekútori zadržiavali vymožené plnenia, a predstavuje jeden z nástrojov posilnenia disciplíny výkonu exekučnej činnosti po novelizáciách zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/25/2022](https://obcan.justice.sk/content/public/item/ad0217b5-1714-40a8-a10d-21164d5cd0f8) — 29. 11. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-25-2022.md)
+  > „Ustanovenie § 157 ods. 4 Exekučného poriadku síce neurčuje lehotu dokedy má exekútor zaslať povinnému zvyšok výťažku, avšak vychádzajúc jednak z ustanovenia § 165 ods. 1 Exekučného poriadku, ktorý stanovuje lehotu siedmich dní na zaslanie prikázaných súm oprávneným osobám, ako aj z ustanovení § 29 ods. 1 až 3 Exekučného poriadku, v zmysle ktorých má exekútor vykonávať svoju funkciu čestne, zodpovedne, svedomito, s odbornou starostlivosťou, s využitím všetkých svojich skúseností a odborných vedomostí a bez zbytočných prieťahov, považuje disciplinárny senát obdobie od 13.12.2021 do 23.09.2022 (tak ako je ohraničený skutok) za tak neprimerane dlhé, že toto nemôže spĺňať požiadavky kladené na riadny výkon exekučnej činnosti.“
+
 ### § 30 — Mlčanlivosť exekútora
 
 > **§ 30**
@@ -347,6 +352,18 @@ Osobitnú pozornosť venuje zákon bankám (odsek 6 — čísla a stavy účtov,
 Odsek 5 rieši osobitnú situáciu, keď má tretia osoba u seba priamo záznamy, dokumenty alebo samotný majetok podliehajúci exekúcii — musí umožniť ich prehliadku, vydanie alebo iné zabezpečujúce opatrenie požadované exekútorom, čo z tejto tretej osoby v podstate robí povinný subjekt aktívnej súčinnosti nad rámec pasívneho oznamovania údajov.
 
 Procesné podmienky poskytovania súčinnosti (odseky 12 – 13) kladú dôraz na bezodkladnosť, bezodplatnosť a prednostne elektronickú formu, pričom pri vytvorených technických podmienkach sa preferuje zdieľaný, nepretržitý a priamy prístup na základe rámcovej dohody komory so záujmovými združeniami (napr. bánk); zároveň zákon chráni tretie osoby pred neprimeraným zaťažovaním žiadosťami nad rámec toho, čo možno od nich spravodlivo požadovať. Pri potrebe zistiť údaje alebo doručiť písomnosť v cudzine sa postupuje prostredníctvom medzinárodnej právnej pomoci sprostredkovanej súdom (odsek 14). Sankciou za neposkytnutie súčinnosti je poriadková pokuta ukladaná súdom na návrh exekútora, plynúca do štátneho rozpočtu (odsek 15) — na rozdiel od donucovacích opatrení voči povinnému podľa § 43a teda tretie osoby sankcionuje výlučne súd, nie priamo exekútor.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/9/2023](https://obcan.justice.sk/content/public/item/58b570dc-f159-46f2-abb3-77df6cb86867) — 13. 12. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-9-2023.md)
+  > „Ukladanie poriadkovej pokuty bolo v čase spáchania skutku, t.j. dňa 20.12.2022, upravené v § 40 ods. 3 a 4 Exekučného poriadku v znení účinnom do 31.3.2023. V zmysle daných zákonných ustanovení bolo možné uložiť poriadkovú pokutu povinnému, pričom § 42 ods. 15 Exekučného poriadku v znení účinnom do 31.3.2023 ustanovoval, že sa táto právna úprava rovnako použila aj pri ukladaní poriadkovej pokuty tretej osobe za neposkytnutie požadovanej súčinnosti.“
+  >
+  > „Z citovaného zákonného ustanovenia jednoznačne vyplýva, že v rozhodnej dobe bol teda disciplinárne obvinený ako exekútor oprávnený podať exekučnému súdu návrh na uloženie poriadkovej pokuty tretej osobe.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 42 ods. 15 účinného do 31. 3. 2023, ktoré na ukladanie poriadkovej pokuty tretej osobe odkazovalo na § 40 ods. 3 a 4.
+- *NSS SR* [31D/10/2023](https://obcan.justice.sk/content/public/item/b4b07296-a23d-448c-8c53-d894c45f0954) — 9. 1. 2024, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-10-2023.md)
+  > „disciplinárne obvinená tým, že zisťovala údaje o bankových účtoch manželky povinného … teda inej osoby než povinného, zavinene porušila § 42 ods. 6 Exekučného poriadku.“
+  >
+  > „Podľa názoru disciplinárneho súdu vzhľadom na povahu porušenej povinnosti a jej opakovanie je škodlivosť konania disciplinárne obvinenej zvýšená, keďže samotné nezákonné priznanie postavenia povinného (v exekučných konaniach) inej osobe ako je povinný uvedený v poverení na vykonanie exekúcie predstavuje dostatočný právny základ pre uznanie disciplinárne obvinenej za vinnú zo závažného disciplinárneho previnenia podľa § 220 ods. 2 Exekučného poriadku.“
 
 ### § 43 — Preukazovanie sa poverením a totožnosťou
 

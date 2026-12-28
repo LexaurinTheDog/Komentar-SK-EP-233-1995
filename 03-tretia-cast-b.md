@@ -226,6 +226,13 @@ Ustanovenie zakladá základnú dvojicu povinností exekútora bezprostredne po 
 
 Odsek 2 časovo viaže upovedomenie povinného o spôsobe vykonania exekúcie na okamih pred vydaním exekučného príkazu — spôsob vykonania teda nemusí byť povinnému známy hneď pri začatí exekúcie, musí mu však byť oznámený skôr, než exekútor pristúpi k jeho faktickej realizácii. Podrobný obsah upovedomenia dopĺňa nasledujúci § 61a.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/11/2022](https://obcan.justice.sk/content/public/item/9e2bfbbb-5efb-4e9c-8270-f19d3577ac08) — 14. 11. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-11-2022.md)
+  > „Po vykonanom dokazovaní dospel disciplinárny senát k záveru, že disciplinárne obvinená v procese realizácie exekúcie … porušila ustanovenia Exekučného poriadku a to konkrétne § 61 ods. 1 a § 61 ods. 2 Exekučného poriadku, keď po tom, ako jej bolo doručené poverenie na vykonanie exekúcie a predtým, ako vydala exekučný príkaz na vykonanie exekúcie prikázaním pohľadávky z účtu v banke a exekučný príkaz na vykonanie exekúcie zrážkami zo mzdy nevydala upovedomenie o začatí exekúcie.“
+  >
+  > „disciplinárny senát prisvedčil argumentácii disciplinárneho navrhovateľa o tom, že uvedeným postupom disciplinárne obvinená jednoznačne porušila svoje povinnosti podľa Exekučného poriadku, čo malo dopady ako na práva povinných (napr. nemožnosť podať návrh na zastavenie exekúcie s odkladným účinkom) tak, v konečnom dôsledku aj na (nezanedbateľnú) výšku odmeny disciplinárne obvinenej (bez ohľadu na jej následnú redukciu).“
+
 ### § 61a — Ďalšie náležitosti upovedomenia o začatí exekúcie
 
 > **§ 61a**

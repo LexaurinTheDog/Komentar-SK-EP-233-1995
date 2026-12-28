@@ -16,6 +16,10 @@ Viz [INDEX.md](INDEX.md) — kompletný prehľad kapitol podľa systematiky zák
 
 Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy. Necituje konkrétnu súdnu judikatúru v základnej verzii — výber je uvedený samostatne, analogicky k sesterským komentárom [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005), [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015), [Komentar-SK-ZP-311-2001](https://github.com/LexaurinTheDog/Komentar-SK-ZP-311-2001), [Komentar-SK-CSP-160-2015](https://github.com/LexaurinTheDog/Komentar-SK-CSP-160-2015), [Komentar-SK-TP-301-2005](https://github.com/LexaurinTheDog/Komentar-SK-TP-301-2005), [Komentar-SK-DP-563-2009](https://github.com/LexaurinTheDog/Komentar-SK-DP-563-2009) a [Komentar-SK-ZR-36-2005](https://github.com/LexaurinTheDog/Komentar-SK-ZR-36-2005).
 
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
+
 ## Licencia
 
 Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](LICENSE). Výkladový text je © 2026 Vojtěch Říha. Doslovné znenia zákona sú úradným dielom vylúčeným z autorskoprávnej ochrany. Komentár je poskytovaný „tak, ako je", bez záruky správnosti či úplnosti.
