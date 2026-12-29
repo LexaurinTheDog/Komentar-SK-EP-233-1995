@@ -34,6 +34,17 @@ Ustanovenie definuje exekútora ako osobu, ktorej štát zveril výkon verejnej 
 
 Odsek 2 otvára priestor pre ďalšiu činnosť exekútora nad rámec exekučnej činnosti v užšom zmysle, avšak výlučne v rozsahu, ktorý zákon výslovne pripúšťa. Ide napríklad o činnosti ako spisovanie exekučných zápisníc, poskytovanie súčinnosti pri vykonávaní dobrovoľných dražieb a podobne, upravené v ďalších častiach zákona. Toto rozlíšenie medzi exekučnou a ďalšou činnosťou má význam napríklad pre poistenie zodpovednosti za škodu (§ 12 ods. 1 písm. b)) a pre podmienky, za akých môže exekútor vôbec začať činnosť vykonávať (§ 12 ods. 1).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2MCdo/20/2011](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911) — 18. 12. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2MCdo-20-2011.md)
+  > „Okrem principiálneho rozdielu medzi povahou dražby v rámci exekučného konania, konanej súdnym exekútorom ako vykonávateľom verejnej moci (§ 2 Exekučného poriadku) pod dozorom exekučného súdu (§ 148 Exekučného poriadku), je podstatný rozdiel v zákonnej úprave.“
+  >
+  > „Dovolací súd len pre úplnosť uvádza, že nie je možné porovnávať dobrovoľnú dražbu s dražbou konanou v rámci exekúcie, ktorú vykonáva exekútor ako štátom splnomocnená osoba (§ 2 Exekučného poriadku) a to pod kontrolou súdu (§ 148 Exekučného poriadku).“
+- *NSS SR* [33D/11/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 3. 4. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-11-2022.md)
+  > „V tomto smere však dáva disciplinárny senát do pozornosti, že je to práve exekútor, kto je štátom určený a splnomocnený na výkon exekučnej činnosti (§ 2 ods. 1 Exekučného poriadku), pričom tento tiež riadi činnosť celého exekútorského úradu a jeho zamestnancov (§ 6 ods. 1 Exekučného poriadku).“
+  >
+  > „Zanedbanie dozoru a dohľadu exekútora nad činnosťou jeho zamestnancov v exekučnom úrade pri výkone jednotlivých úkonov exekučnej činnosti, za ktorú zodpovedá priamo exekútor, nepredstavuje okolnosť, ktorá by zbavovala exekútora jeho zodpovednosti.“
+
 ### § 3 — Nezávislosť a nestrannosť exekútora
 
 > **§ 3**
@@ -47,6 +58,11 @@ Ustanovenie zakotvuje dva kľúčové atribúty výkonu exekučnej činnosti —
 Výpočet prameňov, ktorými je exekútor viazaný, je taxatívny a hierarchicky usporiadaný: ústava a ústavné zákony, medzinárodné zmluvy podľa čl. 7 ods. 2 a 5 ústavy, zákony a vykonávacie predpisy, a napokon rozhodnutia súdu vydané v exekučnom konaní. Väzba na súdne rozhodnutia vydané v exekučnom konaní zdôrazňuje, že hoci exekútor vykonáva svoju činnosť nezávisle, jeho postavenie nie je nezávislé od súdnej kontroly, ktorá je pri výkone exekúcie zachovaná (napríklad prostredníctvom poverenia na vykonanie exekúcie a rozhodovania súdu o opravných prostriedkoch).
 
 Toto ustanovenie je obdobou ústavných záruk nezávislosti súdnej moci, prenesenou na osobu, ktorá vykonáva výkon verejnej moci mimo sústavy súdov, ale v úzkej väzbe na súdne exekučné konanie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2MCdo/16/2011](https://obcan.justice.sk/content/public/item/d899bdac-42fa-4e6f-a2a3-9fecc7e9294e) — 31. 10. 2012, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2MCdo-16-2011.md)
+  > „Nezlučiteľnosť činnosti (funkcie) súdneho exekútora s pracovným pomerom (a inými) vyplývajúca z § 4 Exekučného poriadku predstavuje záruku, že súdny exekútor svoju činnosť spočívajúcu v nútenom výkone súdnych a iných rozhodnutí bude vykonávať nezávisle a nestranne v zmysle § 3 Exekučného poriadku. Inými slovami, súdny exekútor vykonávaním činnosti, ktorá je nezlučiteľná s pracovným pomerom, môže oprávnene vyvolať pochybnosti o jeho nestrannosti a nezaujatosti vo vzťahu k účastníkom exekučného konania.“
 
 ### § 4 — Nezlučiteľnosť funkcie exekútora
 

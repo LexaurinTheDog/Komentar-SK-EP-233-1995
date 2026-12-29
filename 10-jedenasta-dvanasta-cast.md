@@ -174,6 +174,11 @@ Odseky 3 a 4 obsahujú zhodnú dátumovú anomáliu prítomnú priamo v zdrojovo
 
 Odsek 5 rieši vzdelanostný deficit exekútorov vymenovaných v prvých rokoch fungovania profesie (keď platili výnimky podľa § 230): dáva im veľkoryso dlhú lehotu do konca roku 2012 na doplnenie vysokoškolského vzdelania druhého stupňa, pričom nesplnenie tejto povinnosti vedie k povinnému odvolaniu ministrom bez zbytočného odkladu — teda k záväznému, nie len fakultatívnemu dôsledku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6ECdo/140/2013](https://www.nsud.sk/data/att/6cf/624764.812da2.pdf) — 30. 7. 2014 · [karta rozhodnutia](judikatura/NS-SR-6ECdo-140-2013.md)
+  > „S účinnosťou od 1. septembra 2005 bolo zavedené nové znenie § 37 ods. 3 Exekučného poriadku, ktorým sa účastníkom exekučného konania uložila oznamovacia povinnosť ohľadom existencie právnych skutočností zakladajúcich prevod alebo prechod práv a povinností vyplývajúcich z exekučného titulu a exekútorovi povinnosť na základe takéhoto oznámenia podať na súd návrh na pripustenie zmeny účastníctva. V zmysle prechodných ustanovení § 238 ods. 1 a 2 Exekučného poriadku však toto ustanovenie nie je možné aplikovať na exekučné konania začaté pred 1. septembrom 2005, čo je aj posudzovaný exekučný prípad.“
+
 ### § 239 — Terminologické zjednotenie pojmu výkon exekútorského úradu
 
 > **§ 239**

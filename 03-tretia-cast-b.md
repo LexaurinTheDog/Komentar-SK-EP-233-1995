@@ -571,6 +571,13 @@ Popri súdnom zastavení podľa § 61k upravuje toto ustanovenie druhú, kvantit
 
 Procesne odsek 2 umožňuje aj čiastočné zastavenie (na návrh oprávneného alebo v prípadoch § 44 ods. 3 a 6). Odsek 3 spája úplné zastavenie s výzvou na náhradu výdavkov exekútora oprávnenému. Kľúčovou opravnou poistkou je odsek 4 — pri „bezvýslednostných“ a niektorých ďalších dôvodoch (písm. c) až e) a g)) môže ktorýkoľvek účastník do 15 dní podať u exekútora námietky, ktoré exekútor bezodkladne postúpi súdu; súd nedôvodné námietky zamietne, dôvodným vyhovie zrušením upovedomenia alebo vrátením výzvy na prepracovanie. Odsek 5 presne fixuje okamih skončenia exekučného konania podľa toho, či boli alebo neboli podané námietky. Osobitný mechanizmus odsek 6 zavádza pre obchodné spoločnosti pri dôvode podľa písm. c) — zverejnenie v Obchodnom vestníku spúšťa šesťmesačnú lehotu, po ktorej sa spoločnosť zrušuje bez likvidácie (ak proti nej neprebieha konkurz) a registrový súd ju vymaže z registra; ide o priamy nástroj čistenia obchodného registra od nefunkčných subjektov identifikovaných práve neúspešnou exekúciou. Odsek 7 napokon predlžuje bezvýslednostné lehoty o dobu, počas ktorej bola exekúcia odložená — logicky, keďže počas odkladu exekútor v zásade nezisťuje ani nezabezpečuje majetok.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/11/2026](https://obcan.justice.sk/content/public/item/1646bd53-ce17-47a1-a36e-dc4cbad403be) — 27. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-11-2026.md)
+  > „K výmazu žalobcu teda došlo postupom podľa § 61n ods. 6 Exekučného poriadku v nadväznosti na zastavenie exekúcie podľa § 61n ods. 1 písm. c) cit. zákona. V prípade výmazu ex offo na základe týchto ustanovení Exekučného poriadku právna úprava nepredpokladá a neustanovuje právne nástupníctvo.“
+  >
+  > „Žalobca po začatí kasačného konania ku dňu výmazu z obchodného registra (§ 68 ods. 1 Obchodného zákonníka) zanikol ako právnická osoba bez právneho nástupcu, čím stratil právnu subjektivitu a zanikla aj jeho procesná subjektivita.“
+
 ### § 61o — Ukončenie exekúcie iným spôsobom ako zastavením exekúcie
 
 > **§ 61o**

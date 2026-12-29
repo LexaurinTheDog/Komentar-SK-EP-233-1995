@@ -217,6 +217,14 @@ Ak k prevodu alebo prechodu práv či povinností dôjde už po vydaní povereni
 
 Exekútor oznámenie postúpi súdu, a to aj vtedy, ak sa o zmene dozvedel inak než oznámením účastníkov pri výkone vlastnej činnosti (odsek 2) — ide o prejav vyšetrovacej aktivity exekútora smerom k správnosti spisu. Súd na zmenu reaguje vydaním dodatku k povereniu (odsek 3), pričom dodatok sa vydáva aj v prípade čiastočného zastavenia exekúcie voči niektorému z (viacerých) povinných; ak dôvody na zmenu účastníka nie sú preukázané, súd buď exekúciu zastaví, alebo oznámi exekútorovi, že dodatok nevydá — konanie potom pokračuje nezmenené s pôvodnými účastníkmi.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6ECdo/140/2013](https://www.nsud.sk/data/att/6cf/624764.812da2.pdf) — 30. 7. 2014 · [karta rozhodnutia](judikatura/NS-SR-6ECdo-140-2013.md)
+  > „S účinnosťou od 1. septembra 2005 bolo zavedené nové znenie § 37 ods. 3 Exekučného poriadku, ktorým sa účastníkom exekučného konania uložila oznamovacia povinnosť ohľadom existencie právnych skutočností zakladajúcich prevod alebo prechod práv a povinností vyplývajúcich z exekučného titulu a exekútorovi povinnosť na základe takéhoto oznámenia podať na súd návrh na pripustenie zmeny účastníctva.“
+  >
+  > „Tvrdený prevod alebo prechod práv z exekučného titulu sa môže stať predmetom sporu tak, ako tomu bolo aj v danom prípade, keď exekútor pokračoval v konaní s pôvodnou oprávnenou, pretože usúdil, že zmluva o postúpení pohľadávok a ani jej neoverená príloha neobsahovali dostatočnú špecifikáciu postupovanej pohľadávky. Túto otázku však exekútor nebol oprávnený sám riešiť.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 37 ods. 3 účinného do 31. 3. 2017 (návrh exekútora na pripustenie zmeny účastníctva); podľa platného § 37 exekútor oznámenie predloží súdu, ktorý vydá dodatok k povereniu.
+
 ### § 38 — Smrť povinného
 
 > **§ 38**

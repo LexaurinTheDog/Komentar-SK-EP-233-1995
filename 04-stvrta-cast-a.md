@@ -60,6 +60,14 @@ Odseky 3 a 4 zavádzajú osobitný inštitút „drobných exekúcií“ — ide
 
 Odsek 5 upravuje spôsoby exekúcie pri nezastupiteľných a iných nepeňažných povinnostiach (napr. vypratanie nehnuteľnosti, odobratie veci, rozdelenie spoluvlastníctva, odstránenie stavby, zdržanie sa konania), pričom voľba konkrétneho spôsobu sa riadi povahou uloženej povinnosti — tieto spôsoby sú podrobnejšie rozpracované v neskorších častiach zákona upravujúcich uspokojenie práv na iné plnenie ako peňažné.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/11/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 3. 4. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-11-2022.md)
+  > „Pojem „výkon“ exekúcie má podľa § 62 Exekučného poriadku v znení účinnom do 31.03.2017 presnú definíciu, ide o taxatívny výpočet spôsobov výkonu exekúcie, ktorý neumožňuje ich rozšírenie. Exekúciu teda možno vykonávať len spôsobmi uvedenými v Exekučnom poriadku. V tomto smere je potrebné uviesť, že § 63 Exekučného poriadku v znení účinnom do 31.03.2017 neupravuje ako spôsob výkonu exekúcie zriadenie exekučného záložného práva.“
+  >
+  > „Exekučné záložné právo a jeho zriadenie je upravené v § 167 a nasl. Exekučného poriadku v znení účinnom do 31.03.2017. Z predmetného ustanovenia ako aj z povahy exekučného záložného práva je zrejmé, že toto nemá povahu výkonu exekúcie, keďže týmto úkonom nie je možné získať finančné prostriedky a uspokojiť pohľadávku veriteľa, teda oprávneného v exekučnom konaní. Exekučné záložné právo má charakter zabezpečovacieho opatrenia … (zabezpečovacieho procesného úkonu), má slúžiť na zabezpečenie majetku povinného a efektívne brániť tomu, aby sa povinný v exekučnom konaní mohol zbavovať svojho majetku, a takto ukrátiť oprávnených v exekučnom konaní na ich právach.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia účinného do 31. 3. 2017; ani platný § 63 ods. 1 zriadenie exekučného záložného práva medzi spôsobmi exekúcie neuvádza.
+
 ### § 64 — Určenie spôsobu exekúcie exekútorom
 
 > **§ 64**

@@ -234,6 +234,15 @@ Druhý odsek sankcionuje nečinnosť oprávneného — ak si oprávnený neuplat
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/37/2023](https://obcan.justice.sk/content/public/item/aedd1683-5ec2-455a-94cc-3c3a5b5b265e) — 27. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-37-2023.md)
+  > „Dovolací súd v tejto súvislosti zdôrazňuje, že z ustanovenia § 109 Exekučného poriadku vyplýva, že v poddlžníckej žalobe ide o právny vzťah, ktorý oprávnenému dovoľuje, aby vo vlastnom mene uplatňoval právo povinného vyplývajúce z hmotnoprávneho vzťahu povinného k jeho dlžníkovi. Ide len o procesné oprávnenie uspokojiť sa z pohľadávky povinného voči jeho dlžníkovi. Preto sa nemôže prihliadať na práva a povinnosti vyplývajúce z prípadných hmotnoprávnych vzťahov medzi oprávneným a dlžníkom povinného, ale v tomto vzťahu sú právne významné iba práva a povinnosti vyplývajúce z hmotnoprávnych vzťahov medzi povinným a jeho dlžníkom. Nedochádza tu z hľadiska hmotného práva k zmene v osobe veriteľa, teda nevzniká žiadny nový hmotnoprávny vzťah medzi oprávneným a poddlžníkom, keď povinnosť poddlžníka (odporcu) platiť priamo oprávnenému (navrhovateľovi) má svoj základ v procesnom práve a je výrazom núteného výkonu práva, ktorým sa zasahuje do hmotnoprávneho vzťahu povinného a poddlžníka.“
+- *NS SR* [4Ndob/3/2018](https://obcan.justice.sk/content/public/item/d2b09b6b-c4c5-4876-a720-1a657c5adb61) — 27. 4. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Ndob-3-2018.md)
+  > „Exekučný poriadok obsahuje komplexnú úpravu inštitútu poddlžníckej žaloby v ust. § 109, kde je okrem iného upravená aj príslušnosť súdu na konanie a rozhodnutie o takejto žalobe. V zmysle citovaného ustanovenia je súdom príslušným na konanie o poddlžníckej žalobe všeobecný súd dlžníka povinného. Konanie o poddlžníckej žalobe je podľa Civilného sporového poriadku štandardným sporovým konaním, pričom však niektoré špecifické zákonné náležitosti tohto typu konania sú definované priamo v ustanovení § 109 ods. 1 Exekučného poriadku.“
+  >
+  > „Výlučná miestna príslušnosť podľa ustanovenia § 20 písm. c/ C. s. p. sa vzťahuje len na tie konania vyvolané osobitnou povahou prebiehajúceho exekučného konania, kde príslušnosť súdov na konanie nie je upravená v Exekučnom poriadku, a to napr. excindačné žaloby podľa § 44 Exekučného poriadku, t. j. spory výslovne vyvolané samotným exekučným konaním“
+
 ### § 110 — poradie pohľadávok pri exekúcii prikázaním inej pohľadávky
 
 > **§ 110**

@@ -638,6 +638,13 @@ Samotné procesné vedenie disciplinárneho konania (t. j. postup disciplinárne
 
 *Poznámka k zdroju: v spracúvanom výňatku prameňa nasleduje po § 222c priamo § 228f — text neobsahuje ustanovenia § 223 až § 228e, ktoré tento výňatok teda nezachytáva.*
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/25/2022](https://obcan.justice.sk/content/public/item/ad0217b5-1714-40a8-a10d-21164d5cd0f8) — 29. 11. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-25-2022.md)
+  > „S účinnosťou od 1. decembra 2021 bolo zmenené ustanovenie § 222c ods. 1 Exekučného poriadku tak, že pri posudzovaní disciplinárne zodpovednosti exekútorov sa má primerane použiť prvá časť Trestného zákona. Dôsledkom ustanovenia § 222c ods. 1 Exekučného poriadku je, že od 1. decembra 2021 sa v rámci disciplinárneho konania súdnych exekútorov aplikujúc aj ustanovenia § 41 a 42 Trestného zákona, ktoré upravujú ukladanie úhrnného a súhrnného trestu. Z § 42 Trestného zákona pre disciplinárne konanie zásadne platí, že ak súd odsudzuje disciplinárne obvineného za disciplinárne previnenie, ktoré spáchal skôr, ako bolo súdom vyhlásené rozhodnutie za iné jeho disciplinárne previnenie, uloží mu súhrnné disciplinárne opatrenie podľa zásad na uloženie úhrnného trestu.“
+- *NSS SR* [31D/18/2023](https://obcan.justice.sk/content/public/item/ff489760-eb6e-4ed0-af46-2ba272592c6f) — 24. 9. 2024, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-18-2023.md)
+  > „Priťažujúcou okolnosťou pre disciplinárne obvineného bolo (§ 37 písm. m) Trestného zákona v spojení s § 222c ods. 1 Exekučného poriadku), že disciplinárne obvinený … bol už za jedno disciplinárne previnenie uznaný vinným a v čase páchania skutku disciplinárny postih nebol ešte zahladený.“
+
 ### § 228f — Zahladenie disciplinárneho postihu
 
 > **§ 228f**
