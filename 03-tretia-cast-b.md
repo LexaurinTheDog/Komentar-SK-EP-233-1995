@@ -182,6 +182,17 @@ Ak samotné zisťovanie nestačí na ukončenie exekúcie, nastupuje povinnosť 
 
 Odsek 4 zakotvuje osobitnú oznamovaciu povinnosť voči orgánu štátnej správy vo veciach náhradného výživného, a to bezplatne elektronickými prostriedkami — jednak o procesných udalostiach (odklad, zastavenie, iné ukončenie exekúcie) do ôsmich dní, jednak o vymožených sumách výživného do troch pracovných dní od vymoženia. V texte zdroja sa v písmene b) vyskytuje zjavná preklepová anomália „výžinom“ namiesto „výživnom“. Odsek 5 deleguje podrobnú úpravu zisťovania majetku a obsahu správ na vykonávací predpis ministerstva.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/14/2023](https://obcan.justice.sk/content/public/item/595968d3-4c69-45c6-9925-3aef8ec91b1c) — 16. 4. 2024, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-14-2023.md)
+  > „Disciplinárne obvinená totiž nespisovala zoznam majetku povinného podľa § 39 Exekučného poriadku, ale podávala správu oprávnenému podľa § 29 ods. 7 v spojení s § 59 ods. 5 Exekučného poriadku, pre ktorej obsah sú náležitosti stanovené v § 4 ods. 1 Vyhlášky č. 68/2017 Z. z. Argumentácia navrhovateľa požiadavkami na obsah zoznamu majetku povinného preto nemohla obstáť.“
+- *NSS SR* [8Asan/8/2020](https://obcan.justice.sk/content/public/item/b7532a4b-1a44-461f-8dcb-300a949fc361) — 9. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-8-2020.md)
+  > „Nepochybne, hlavným účelom právnej úpravy Exekučného poriadku je uspokojenie pohľadávky oprávneného, avšak musí sa tak diať v limitoch vyplývajúcich zo všeobecne“
+  >
+  > „záväznej právnej úpravy“
+  >
+  > „Kasačný súd má za to, že takýto jednoduchý matematický úkon je nepochybne možné považovať pod bežnú odbornú starostlivosť, ktorú je od súdneho exekútora možné očakávať v súvislosti s jeho právomocami, ale aj v súvislosti s jeho zákonnými povinnosťami podľa § 64 Exekučného poriadku, resp. podľa § 59 ods. 1 Exekučného poriadku, a to práve s cieľom nedôvodného a predčasného uplatňovania ďalších úkonov smerujúcich k obmedzovaniu práv povinného.“
+
 ### § 60 — Priorita uspokojenia vymáhaných nárokov
 
 > **§ 60**
@@ -503,6 +514,15 @@ Ustanovenie zakotvuje taxatívne dôvody, pre ktoré súd (nie exekútor) exekú
 Procesný rámec uplatnenia týchto dôvodov stanovuje odsek 2 — povinný má na podanie odôvodneného návrhu 15 dní od doručenia upovedomenia o začatí exekúcie, pričom musí uviesť všetky skutočnosti uplatniteľné k tomuto dňu; takýto (prvý, včasný) návrh má odkladný účinok. Odsek 3 sprísňuje neskoršie a ďalšie v poradí návrhy — v nich možno namietať už len nové skutočnosti, ktoré nastali po uplynutí pôvodnej lehoty, resp. po podaní predchádzajúceho návrhu, s výnimkou skutočností, ktoré povinný bez vlastnej viny nemohol uplatniť skôr. Systém tak bráni účelovému „porciovaniu“ námietok na obštrukciu konania.
 
 Odklad ako automatický dôsledok podania návrhu je oslabený v troch prípadoch podľa odseku 4 — pri oneskorených/ďalších návrhoch podľa odseku 3, pri exekučných tituloch vydaných ako neodkladné opatrenie alebo zabezpečenie dôkazu, a pri nepeňažnej exekúcii doloženej osvedčením o neplnení a znaleckým posudkom o hodnote povinnosti. Odsek 5 upravuje procesný postup — návrh sa podáva u exekútora, ktorý vyzve oprávneného na vyjadrenie (najmenej desaťdňová lehota); pri súhlase oprávneného vydá priamo upovedomenie o zastavení, inak celý spis s vyjadreniami postúpi na rozhodnutie súdu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/93/2019](https://www.nsud.sk/data/att/3cf/643256.6e3d47.pdf) — 27. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-93-2019.md)
+  > „Rovnako tak nemôže obstáť tvrdenie žalobcu, že žalovaný môže v exekučnom konaní uplatniť návrh na zastavenie exekúcie podľa § 61k ods. 1 písm. d/ Exekučného poriadku, nakoľko medzi iné skutočnosti, ktoré bránia vymáhateľnosti exekučného titulu, nemožno zaradiť prípad, kedy došlo k zániku judikovanej pohľadávky alebo jej časti započítaním, ku ktorému došlo ešte pred vznikom (vydaním) exekučného titulu,“
+  >
+  > „nakoľko s touto skutočnosťou sa musí vysporiadať súd rozhodujúci v sporovom konaní, a nie exekučný súd. Relevantným dôvodom pre zastavenie exekúcie by bol výlučne prípad, kedy by došlo k započítaciemu prejavu po vzniku exekučného titulu (po vydaní rozsudku okresného súdu), a to s poukazom na znenie ustanovenia § 61k ods. 1 písm. a/ Exekučného poriadku.“
+- *NS SR* [9Cdo/265/2021](https://obcan.justice.sk/content/public/item/8f5ab06b-7aaf-4b31-9d47-3fa8c2331250) — 17. 8. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-265-2021.md)
+  > „Ani v prípade, že by splnenie takto uloženej povinnosti zo strany žalovaného nebolo možné z dôvodu nedostatku súčinnosti tretej osoby, táto situácia by sa neprejavila ako nedostatok materiálnej vykonateľnosti rozhodnutia, ale prípadne v rámci exekučného konania, kde by zakladala právo žalovaného brániť sa proti výkonu rozhodnutia podaním návrhu na zastavenie exekúcie pre následnú nemožnosť splnenia uloženej povinnosti (§ 61k ods. 1 písm. d) zákon č. 233/1995 Z.z. Exekučný poriadok v znení neskorších predpisov).“
 
 ### § 61l — Rozhodovanie o návrhu na zastavenie exekúcie
 

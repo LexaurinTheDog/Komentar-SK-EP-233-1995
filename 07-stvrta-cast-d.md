@@ -110,6 +110,18 @@ Odsek 3 osobitne rieši postavenie úrokov (obmedzených na posledné tri roky p
 
 Odsek 4 napokon pamätá na prebytok — ak výťažok prevyšuje všetky uspokojované pohľadávky, zvyšok sa vyplatí späť povinnému, čo potvrdzuje, že exekúcia smeruje výlučne k uspokojeniu veriteľov, nie k obohateniu na úkor povinného.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/25/2022](https://obcan.justice.sk/content/public/item/ad0217b5-1714-40a8-a10d-21164d5cd0f8) — 29. 11. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-25-2022.md)
+  > „Ustanovenie § 157 ods. 4 Exekučného poriadku síce neurčuje lehotu dokedy má exekútor zaslať povinnému zvyšok výťažku, avšak vychádzajúc jednak z ustanovenia § 165 ods. 1 Exekučného poriadku, ktorý stanovuje lehotu siedmich dní na zaslanie prikázaných súm oprávneným osobám, ako aj z ustanovení § 29 ods. 1 až 3 Exekučného poriadku, v zmysle ktorých má exekútor vykonávať svoju funkciu čestne, zodpovedne, svedomito, s odbornou starostlivosťou, s využitím všetkých svojich skúseností a odborných vedomostí a bez zbytočných prieťahov, považuje disciplinárny senát obdobie“
+  >
+  > „za tak neprimerane dlhé, že toto nemôže spĺňať požiadavky kladené na riadny výkon exekučnej činnosti.“
+- *NSS SR* [33D/1/2025](https://obcan.justice.sk/content/public/item/ef082b6a-2127-4702-83fe-157ade6bbba8) — 16. 6. 2025, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-1-2025.md)
+  > „Z vyššie uvedeného ustanovenia vyplýva, že podmienkou na to, aby exekútor vyplatil zvyšok výťažku povinnému, je úhrada pohľadávok všetkých oprávnených.“
+  >
+  > „V čase, ktorým navrhovateľ ohraničil skutok 2, tak nebola splnená podmienka na výplatu výťažku predaja povinnému 1., pretože ešte neboli uhradené pohľadávky všetkým oprávneným.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 157 ods. 4 účinného do 31. marca 2017, ktoré je obsahovo zhodné s platným znením.
+
 ### § 158 — Vospolné záložné právo
 
 > **§ 158**
@@ -253,6 +265,11 @@ Zriadenie exekučného záložného práva je samostatným spôsobom exekúcie n
 Odsek 2 podmieňuje zriadenie tohto záložného práva výlučne návrhom oprávneného — z úradnej moci ho exekútor nezriaďuje. Zákon zároveň výslovne vylučuje potrebu súhlasu prípadného skoršieho záložného veriteľa, čím sa zdôrazňuje verejnoprávna (exekučná) povaha tohto záložného práva odlišná od zmluvného záložného práva.
 
 Odsek 3 ukladá exekútorovi následnú povinnosť — po zastavení exekúcie musí do siedmich dní oznámiť okresnému úradu (katastrálnemu orgánu) zrušenie exekučného záložného práva, aby stav zápisu v katastri zodpovedal skutočnosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obdo/34/2018](https://www.nsud.sk/data/att/16f/531336.c83697.pdf) — 29. 1. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Obdo-34-2018.md)
+  > „Exekučné záložné právo, zriadené podľa § 167 zák. č. 233/1995 Z. z. (Exekučný poriadok) na základe exekučného príkazu, je výlučne procesným zabezpečovacím inštitútom pre potreby exekučného konania. Po zastavení exekučného konania podľa § 167 ods. 3 Exekučného poriadku je exekútor poverený vykonaním exekúcie povinný do 7 dní od zastavenia exekúcie oznámiť príslušnému okresnému úradu (katastrálnemu odboru) zrušenie exekučného záložného práva. Následne zrušené exekučné záložné právo nemôže mať vplyv na poradie záložných práv v konkurze a nie je zabezpečovacím právom v zmysle § 8 ZKR.“
 
 ### § 168 — Postup exekútora pri zriaďovaní záložného práva a doručovanie exekučného príkazu
 

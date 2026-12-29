@@ -568,3 +568,8 @@ Ustanovenie štrukturálne zodpovedá úprave začatia exekúcie zrážkami zo m
 Odsek 2 upravuje spôsob doručovania príkazu banke, pričom uprednostňuje elektronickú komunikáciu na základe dohody medzi komorou (Slovenskou komorou exekútorov) a záujmovým združením bánk; doručenie do vlastných rúk sa uplatní len subsidiárne pri technických prekážkach elektronickej komunikácie. Táto elektronizácia doručovania zodpovedá potrebe rýchleho a plošného blokovania prostriedkov skôr, než by mohli byť povinným vyvedené z dosahu exekúcie.
 
 Odsek 3 zakotvuje okamih straty dispozičného práva povinného k blokovaným prostriedkom — nastáva priamo doručením príkazu banke, obdobne ako pri strate práva na časť mzdy podľa § 66 ods. 3, pričom výnimkou zostáva možnosť povinného plniť práve vymáhanú pohľadávku vrátane príslušenstva a trov exekúcie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/4/2022](https://obcan.justice.sk/content/public/item/f1880d15-3c5d-43fc-b893-ce9bb3be2cd9) — 9. 6. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-4-2022.md)
+  > „Vydanie upovedomenia alebo príkazu na nesprávnu povinnú osobu, t.j. v rozpore so zákonom, vyvoláva bez ďalšieho nielen nezákonnosť, resp. vadu tohto aktu, ale aj samotnej nadväzujúcej exekúcie (prikázaním pohľadávky z účtu v banke).“

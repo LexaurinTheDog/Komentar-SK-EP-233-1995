@@ -28,6 +28,20 @@ Odsek 4 rieši dôsledky nečinnosti exekútora: ak v stanovenej lehote nevydá 
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/190/2018](https://obcan.justice.sk/content/public/item/301b6a72-9edd-4d5e-80b3-f69b86e632e6) — 29. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-190-2018.md)
+  > „Žalobca okrem vymedzenia konania žalovanej, ktorá mala porušiť svoje povinnosti, aké jej ukladajú ustanovenia § 95 ods. 3, § 96 ods. 3 a § 97 Exekučného poriadku (porovnaj str. 2, ods. 3, 5 a 6 žaloby), teda povinnosti, ktoré pre banku vyplývajú z procesného predpisu, v dôsledku porušenie ktorých sa oprávnený môže na všeobecnom súde banky domáhať, aby mu banka zaplatila sumu, na ktorú by mal právo, keby banka postupovala správne (poddlžnícka žaloba), žiadnym spôsobom nevymedzuje, v čom podľa neho má spočívať škoda ako majetková ujma vyjadriteľná v peniazoch, ktorá spočíva v zmenšení majetkového stavu poškodeného v porovnaní k časovému medzníku, keď došlo k škodlivej udalosti.“
+- *NSS SR* [31D/4/2022](https://obcan.justice.sk/content/public/item/6ccdf016-b7e6-4c69-9fdc-d7de15ac1495) — 7. 2. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-4-2022.md)
+  > „To aj napriek tomu, že § 96 ods. 1 Exekučného poriadku vydanie exekučného príkazu bez rozhodnutia exekučného súdu o zamietnutí návrhu na zastavenie exekúcie nepripúšťa.“
+  >
+  > „Konanie, ktorým sa znemožní v exekučnom konaní povinnému protizákonne súdnym exekútorom v rámci výkonu verejnej moci realizovať prostriedok nápravy a súdny exekútor následne protizákonne vydá exekučný príkaz bez rozhodnutia o tomto opravnom prostriedku, je vážnym zásahom do práv a právnej istoty povinného, ako najslabšieho subjektu exekučného konania.“
+- *NSS SR* [31D/20/2022](https://obcan.justice.sk/content/public/item/89d11aff-ae78-4284-a49d-692461c8ed77) — 31. 1. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-20-2022.md)
+  > „Z citovanej právne úpravy vyplýva vôľa zákonodarcu, že exekútor bol povinný vydať exekučný príkaz až po právoplatnom rozhodnutí súdu o zamietnutí námietok povinného proti exekúcii.“
+  >
+  > „teda za účinnosti právnej úpravy citovaných právnych noriem § 96 ods. 1 a § 107 ods. 1 Exekučného poriadku v znení účinnom od 01.04.2017, ktorá práva úprava upúšťa od právoplatnosti rozhodnutia (uznesenia) súdu, ktorým súd zamietol návrh povinného na zastavenie exekučného konania.“
+  *Poznámka:* Prvá citovaná veta sa týka úpravy účinnej do 31. marca 2017 (námietky proti exekúcii); druhá vystihuje platné znenie § 96 ods. 1.
+
 ### § 97 — poradie pohľadávok pri exekúcii z účtu v banke
 
 > **§ 97**

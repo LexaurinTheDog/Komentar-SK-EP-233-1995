@@ -128,6 +128,12 @@ Terminologicko-štatútová transformačná klauzula: osoby, ktoré pôsobili po
 
 Ustanovenie kombinuje dve odlišné intertemporálne pravidlá pochádzajúce zjavne z rôznych novelizačných období. Odsek 1 sa vzťahuje na pôvodné znenie z roku 1995 — exekúcie začaté do dňa vyhlásenia zákona (nie účinnosti, čo je terminologicky dôležité rozlíšenie) sa dokončia už podľa nového zákona, teda zákonodarca tu zvolil okamžitú aplikáciu nového režimu aj na konania, ktoré v čase vyhlásenia ešte prebiehali. Odsek 2 naopak pochádza z neskoršej novelizácie (súvisiacej s výraznou zmenou procesnej úpravy k 1. februáru 2002) a stanovuje opačné pravidlo — kontinuitu podľa doterajších predpisov pre konania začaté do tohto dátumu. Súbeh oboch odsekov v jednom paragrafe ilustruje, ako sa prechodné ustanovenia v priebehu desaťročí kumulatívne vrstvia na pôvodný text zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2MCdo/1/2013](https://obcan.justice.sk/content/public/item/43ad1606-b771-4aaf-a96e-f48ef9622e8e) — 28. 11. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2MCdo-1-2013.md)
+  > „Dovolací súd zastáva názor, že i keď podľa prechodných ustanovení Exekučného poriadku k úpravám účinným od 1. februára 2002 (§ 235 ods. 2 Exekučného poriadku) nebolo možné aplikovať § 37 ods. 1 Exekučného poriadku v znení od 1. februára 2002, predsa len mal byť súdny exekútor v danej veci považovaný za účastníka pre určitý úsek konania, a to bez ohľadu na skutočnosť, že zákon ho výslovne za účastníka neoznačoval. Súdny exekútor bol totiž pri rozhodovaní o trovách exekúcie subjektom, o koho procesných právach a povinnostiach sa rozhodovalo.“
+  *Poznámka:* Odkaz na § 37 ods. 1 sa týka znenia Exekučného poriadku pred 1. aprílom 2017 (vymedzenie účastníkov konania).
+
 ### § 236 — Strata platnosti § 115 ods. 4
 
 > **§ 236**
@@ -409,6 +415,11 @@ Toto ustanovenie sa výnimočne netýka novely s legisvakančnou lehotou, ale no
 
 Zákon zároveň konštruuje vyváženú štruktúru následkov: dotknuté exekúcie sa až do vyriešenia otázky doplnenia automaticky odkladajú (odsek 3), pričom platí vyvrátiteľná domnienka existencie dôvodu na zastavenie podľa § 57 ods. 1 písm. m) (odsek 4). Ak oprávnený návrh v lehote nedoplní, nasleduje automatické zastavenie exekúcie (odsek 5) — ide teda o pomerne prísnu sankciu za nečinnosť oprávneného. Ak naopak návrh doplní, súd musí preskúmať dôvody zastavenia a inak rozhodnúť o pokračovaní v exekúcii (odsek 6), čím konanie pokračuje ako predtým. Naliehavosť a retroaktívna povaha tohto ustanovenia naznačujú, že reaguje na akútny legislatívny alebo ústavnoprávny problém s formálnymi náležitosťami návrhov na exekúciu v prebiehajúcich konaniach.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2ECdo/8/2017](https://www.nsud.sk/data/att/ba9/539498.32b2d3.pdf) — 30. 8. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2ECdo-8-2017.md)
+  > „Zároveň podľa § 243f ods. 1 Exekučného poriadku v znení účinnom od 23. decembra 2015, v exekučných konaniach, ktoré sa začali pred 23. decembrom 2015, a v ktorých sa od 23. decembra 2015 vyžadujú pri podaní návrhu na vykonanie exekúcie náležitosti podľa § 39 ods. 4, bola oprávneným zakotvená povinnosť doplniť návrh na vykonanie exekúcie podľa § 39 ods. 4 v lehote do 22. januára 2016 s tým, že ak si oprávnený uvedenú zákonnú povinnosť splní, je exekučný súd povinný preskúmať, či je alebo nie je daný dôvod na zastavenie exekúcie podľa ustanovenia § 57 ods. 1 písm. m/ Exekučného poriadku (viď § 243f ods. 6).“
+
 ### § 243g — Prechodné ustanovenia k úpravám účinným od 1. februára 2017
 
 > **§ 243g**
@@ -446,6 +457,11 @@ Zákon stanovuje kaskádu krátkych, presne určených lehôt — exekútor mus�
 **Výklad:**
 
 Toto ustanovenie je nosným prechodným pravidlom k samotnej rajonizačnej reforme — jasne oddeľuje osud starých konaní (dokončia sa podľa dovtedajších predpisov, ak § 243i až § 243k neustanovujú inak) od pôsobnosti nových pravidiel prideľovania vecí (§ 55 ods. 4 a 5), ktoré sa uplatnia len na veci pridelené už po reforme. Odseky 2 a 3 naväzujú na predchádzajúci § 243g a diferencujú okamih, od ktorého sa na jednotlivých exekútorov vzťahuje nové pravidlo obmedzenia počtu vecí či rovnomerného prideľovania podľa § 55 ods. 1 — exekútori, ktorí podali čestné vyhlásenie riadne v pôvodnej lehote, podliehajú novému pravidlu skôr, zatiaľ čo tí, ktorí ho podali dodatočne (podľa § 243g ods. 3), až od 1. marca 2018. Paragraf sa tak stáva referenčným bodom, na ktorý sa opakovane odkazujú aj neskoršie ustanovenia (§ 243o, § 243p, § 243q), keď potrebujú vymedziť okruh „starých" konaní vedených v rajonizačnom prechodnom režime.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Oboer/1/2017](https://obcan.justice.sk/content/public/item/fb030ef1-24a6-4f99-87ab-f277c476db72) — 28. 9. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Oboer-1-2017.md)
+  > „Zároveň dovolací súd uvádza, že vzhľadom na prechodné ustanovenie § 243h ods. 1 Exekučného poriadku sa na exekučné konania začaté do 31. marca 2017 nevzťahuje ustanovenie § 202 ods. 4 Exekučného poriadku v znení účinnom od 1. apríla 2017. Ustanovenie § 202 ods. 4 Exekučného poriadku v znení účinnom od 1. apríla 2017 vylučuje podanie dovolania a dovolania generálneho prokurátora výlučne v exekučných konaniach, ktoré začali od 1. apríla 2017.“
 
 ### § 243i — Žiadosť o udelenie poverenia v starých konaniach
 

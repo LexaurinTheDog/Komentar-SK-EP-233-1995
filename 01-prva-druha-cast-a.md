@@ -92,6 +92,11 @@ Ustanovenie deklaruje verejnoprávnu povahu postavenia exekútora. Odsek 1 prizn
 
 Odsek 2 ide ešte ďalej a kvalifikuje samotný výkon exekučnej činnosti ako výkon verejnej moci. Táto kvalifikácia je kľúčová pre pochopenie celej koncepcie zákona — exekútor nevystupuje ako súkromnoprávny zástupca oprávneného, ale ako nositeľ delegovanej štátnej moci, ktorý autoritatívne a jednostranne zasahuje do práv povinného (napríklad blokovaním účtov, zrážkami zo mzdy, predajom majetku). Z tejto povahy vyplývajú aj zvýšené nároky na zákonnosť postupu exekútora a možnosť súdneho prieskumu jeho úkonov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/3/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 3. 5. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-3-2023.md)
+  > „Súdny exekútor je orgánom ochrany práva zaradeným do systému justičných orgánov Slovenskej republiky. V tejto súvislosti ustanovenie § 5 ods. 1 Exekučného poriadku deklaruje, že pri výkone exekučnej činnosti má súdny exekútor postavenie verejného činiteľa a v zmysle ods. 2 je vykonávanie exekučnej činnosti výkonom verejnej moci.“
+
 ### § 5a — Ochrana označenia „súdny exekútor“
 
 > **§ 5a**
@@ -167,6 +172,17 @@ Odseky 2 až 4 vymedzujú obsah, formy a nástroje štátneho dohľadu. Dohľad 
 Odsek 5 zapája do výkonu štátneho dohľadu aj komoru, ktorá na požiadanie ministerstva spolupôsobí — ide o prejav previazanosti štátneho dohľadu a stavovskej samosprávy, typickej pre slobodné právnické povolania. Odsek 6 ukladá exekútorovi priebežnú oznamovaciu povinnosť voči ministerstvu ohľadom zmien evidovaných údajov a skutočností relevantných pre trvanie funkcie.
 
 Odsek 7 upravuje systém vzájomného reportingu medzi exekútormi, komorou a ministerstvom — exekútor je povinný do 31. januára podať komore správu o svojej agende za predchádzajúci rok, na základe čoho komora do 30. apríla vypracuje a zverejní súhrnnú správu o činnosti komory a exekútorov, vrátane údajov o vybavovaní sťažností. Tento mechanizmus zabezpečuje transparentnosť fungovania exekučného systému ako celku a poskytuje ministerstvu aj verejnosti prehľad o vyťaženosti a efektivite exekučnej agendy.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/4/2023](https://obcan.justice.sk/content/public/item/d5b77d25-0131-43f7-9b96-7853f7e44f72) — 29. 6. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-4-2023.md)
+  > „Najvyšší správny súd však v prvom rade pre účely súdenej veci poukazuje na to, že je potrebné rozlišovať medzi inštitútom nazerania do exekučného spisu (podľa § 205 Exekučného poriadku) a požičiavaním exekučných spisov oprávneným subjektom (podľa § 207 Exekučného poriadku), resp. predkladaním exekučného spisu orgánu dohľadu podľa § 8 ods. 4 Exekučného poriadku.“
+  >
+  > „má za to, že nie je vylúčené, aby konanie akéhokoľvek súdneho exekútora spočívajúce v nepožičaní alebo nepredložení exekučného spisu oprávneným osobám, napr. opakovane, t. j. po tom, čo už bol raz za takéto konanie súdny exekútor právoplatne disciplinárne postihnutý, bolo právne kvalifikované ako závažné disciplinárne previnenie, a to bez ohľadu na to, že porušenie ustanovenia § 8 ods. 4 písm. a) Exekučného poriadku je v ustanovení § 8 ods. 8 Exekučného poriadku vymedzené ako „disciplinárne previnenie" (t. j. bez dodatočnej špecifikácie „závažné").“
+- *NSS SR* [6Svk/2/2025](https://obcan.justice.sk/content/public/item/c8684660-d1a9-41bd-becc-0ab33c419780) — 26. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-2-2025.md)
+  > „Výkon štátneho dohľadu tak predstavuje výnimku zo zásady nezávislosti súdneho exekútora zakotvenej v § 2 Exekučného poriadku. Súdny exekútor je povinný Ministerstvu“
+  >
+  > „spravodlivosti Slovenskej republiky pri výkone štátneho dohľadu bez zbytočného odkladu predložiť spisy, o ktoré ministerstvo spravodlivosti požiada, či poskytnúť mu inú súčinnosť pod sankciou disciplinárneho previnenia súdneho exekútora za nesplnenie tejto povinnosti.“
 
 ### § 9 — Právomoci ministra spravodlivosti
 
