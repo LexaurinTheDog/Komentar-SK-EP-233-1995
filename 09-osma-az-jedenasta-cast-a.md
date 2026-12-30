@@ -515,6 +515,13 @@ Ak kontrolná komisia zistí, že konanie exekútora zakladá disciplinárne pre
 
 Ide o základné, deklaratórne ustanovenie zakladajúce samostatný druh právnej zodpovednosti exekútora — disciplinárnu zodpovednosť, odlišnú od zodpovednosti trestnej, občianskoprávnej či administratívnoprávnej. Nasledujúce ustanovenia (§ 220 a nasl.) definujú skutkovú podstatu disciplinárneho previnenia a sankčný systém, ktorým sa táto zodpovednosť realizuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [33D/6/2025](https://obcan.justice.sk/content/public/item/818f2047-2a89-4f77-901f-8a8cf9652885) — 29. 1. 2026, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-6-2025.md)
+  > „Na vznik disciplinárnej zodpovednosti súdneho exekútora musia byť naplnené materiálne predpoklady. 32. Materiálnym predpokladom disciplinárnej zodpovednosti je relevantný stupeň spoločenskej škodlivosti. Ustanovenie § 220 ods. 1 Exekučného poriadku nemá explicitné ustanovenie o existencii zákonného znaku spoločenskej škodlivosti.“
+- *NSS SR* [33D/3/2025](https://obcan.justice.sk/content/public/item/616713d7-4ec4-47a7-b8df-26464924b29d) — 2. 10. 2025, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-3-2025.md)
+  > „Súdny exekútor vykonáva exekúciu na základe poverenia vydaného súdom na žiadosť súdneho exekútora, exekučnú činnosť nevykonáva proti svojej vôli, a to tým viac, že exekútorskú činnosť vykonáva ako slobodné povolanie. Pri výkone exekučnej činnosti je orgánom verejnej moci, je súčasťou súdnej moci, a v trestnoprávnej rovine je verejným činiteľom. Keďže ide o orgán, ktorý je kreovaný štátom a vykonáva úlohy štátu, je právom a zároveň povinnosťou štátu regulovať činnosť exekútora a kontrolovať ho.“
+
 ### § 220 — Disciplinárne previnenie
 
 > **§ 220**

@@ -43,6 +43,13 @@ Odsek 2 rozširuje rovnaký postup na cudzie exekučné tituly, pričom rozlišu
 
 Odsek 4 spresňuje, že zamietnutie môže byť čiastočné — pri dôvode podľa písm. g) sa zamietne len tá časť opakujúceho sa príslušenstva, ktorá vznikla po vykonateľnosti exekučného titulu, zatiaľ čo zvyšok návrhu môže byť procesne úspešný.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/144/2024](https://obcan.justice.sk/content/public/item/25817603-0472-45f9-8e73-ef2e1e8b9aaf) — 23. 1. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-144-2024.md)
+  > „Dovolacia argumentácia žalobcu odkazom na závery uznesenia Ústavného súdu Slovenskej republiky č. k. PLz. ÚS 1/2022 z 15. júna 2022 je kontraproduktívna, lebo naopak, podporuje správnosť postupu nižších súdov; ako akcentoval Ústavný súd Slovenskej republiky, ustanovenie § 53 ods. 3 písm. e) Exekučného poriadku je nevyhnutné interpretovať tak, že aj keď v konaní o vydanie platobného rozkazu bolo možné namietať alebo preskúmavať neprijateľné zmluvné podmienky, ale právomoc na vydanie platobného rozkazu bola zverená vyššiemu súdnemu úradníkovi a vyšší súdny úradník platobný rozkaz vydal, možnosť podania odporu bola limitovaná lehotou 15 dní od doručenia platobného rozkazu a právna úprava vyžadovala, aby spotrebiteľ odpor vecne odôvodnil - otvára to priestor na ex offo kontrolu existencie neprijateľných zmluvných podmienok v štádiu vykonávacieho konania.“
+  >
+  > „V praxi to znamená, že všeobecnému súdu v exekučnom konaní prináleží skúmať exekučný titul platobný rozkaz vydaný vyšším súdnym úradníkom z hľadiska posúdenia dôvodnosti vymáhania nároku, ktorý má pôvod v spotrebiteľskej zmluve, teda skúmať, či spotrebiteľská zmluva neobsahuje neprijateľné zmluvné podmienky a či netrpí vadami, ktoré majú vplyv na nárok vymáhaný v exekučnom konaní.“
+
 ### § 54 — Osobitný postup pri cudzom exekučnom titule
 
 > **§ 54**

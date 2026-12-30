@@ -132,6 +132,11 @@ Ak banka niektorú z týchto povinností poruší, oprávnený sa nemusí domáh
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/79/2019](https://www.nsud.sk/data/att/e28/512948.356e99.pdf) — 21. 5. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-79-2019.md)
+  > „Nad rámec dovolacieho konania iba poznamenáva, že otázka aktívnej legitimácie na podanie poddlžníckej žaloby v zmysle § § 103 Exekučného poriadku v rozhodovacej praxi všeobecných súdov už bola riešená v súlade so závermi, aké prijali súdy nižších stupňov v preskúmavanom konaní. Záver všeobecných súdov, že tzv. poddlžnícku žalobu voči banke, ktorou sa v zmysle Exekučného poriadku možno domáhať plnenia všetkých nárokov, vrátane trov exekútora, môže podať iba oprávnený z exekúcie, považuje za ústavne súladný aj Ústavný súd Slovenskej republiky (nález z 20. októbra 2011 sp.zn. II. ÚS 314/2011).“
+
 ### § 104 — pohľadávky nepodliehajúce exekúcii z účtu v banke
 
 > **§ 104**

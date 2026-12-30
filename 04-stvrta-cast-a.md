@@ -80,6 +80,18 @@ Voľba konkrétneho spôsobu exekúcie z okruhu prípustných spôsobov podľa �
 
 Druhá veta zakotvuje zásadu primeranosti (proporcionality) — spôsob exekúcie musí zodpovedať výške vymáhanej povinnosti a hodnota zabezpečovaného majetku nesmie vymáhanú pohľadávku neprimerane prevyšovať. Táto zásada je konkretizáciou všeobecného ústavného princípu ochrany vlastníctva a nadväzuje na základné zásady exekučného konania upravené vo všeobecnej časti zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Asan/8/2020](https://obcan.justice.sk/content/public/item/b7532a4b-1a44-461f-8dcb-300a949fc361) — 9. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-8-2020.md)
+  > „Kľúčovou v súdenej veci nebola samotná disproporcia blokovaného majetku a vymáhanej pohľadávky, ale to, že k blokovaniu majetku vôbec došlo (keď už peňažné prostriedky na uspokojenie vymáhanej pohľadávky boli vinkulované na peňažnom účte povinného v prospech žalovaného).“
+  >
+  > „Za daných okolností je potom aj podľa názoru kasačného súdu bez relevancie skúmať hodnotu blokovaných nehnuteľností, keď je preukázané, že neprimeranosť výkonu exekúcie, a teda porušenie § 64 Exekučného poriadku, bola naplnená už len zriadením exekučného … záložného práva k nehnuteľnostiam povinného, keď uskutočnenie tohto úkonu nebolo opodstatnené z dôvodu, že v rozhodnom čase už boli účinne uplatnené iné nástroje výkonu rozhodnutia (podľa Exekučného poriadku) smerujúce k úplnému uspokojeniu oprávneného v exekučnom konaní.“
+- *NS SR* [4Tdo/5/2020](https://www.nsud.sk/data/att/350/504509.cc9a98.pdf) — 2. 3. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Tdo-5-2020.md)
+  > „V tejto súvislosti nie je pravdivé tvrdenie, že bez návrhu oprávneného nie je podľa § 116 ods. 1 Exekučného poriadku možné vykonať exekúciu predajom hnuteľných vecí, pretože v zmysle § 64 Exekučného poriadku spôsob vykonania exekúcie určuje exekútor (ak nejde o prípady uvedené v zákone, najmä exekučné záložné právo) a § 116 dáva oprávnenému len možnosť takýto spôsob výkonu exekúcie navrhnúť, ak má vedomosti o existencii vecí, ktoré by mohli byť jej predmetom.“
+- *NSS SR* [33D/11/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 3. 4. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-11-2022.md)
+  > „Z vyššie uvedeného výkladu je zrejmé, že konaním popísaným navrhovateľom v bode I. jeho disciplinárneho návrhu sa disciplinárne obvinený nemohol dopustiť porušenia povinností súdneho exekútora podľa § 61 ods. 1 Exekučného poriadku v znení účinnom do 31.03.2017 a § 64 Exekučného poriadku v znení účinnom do 31.05.2014, keďže tieto povinnosti sa v relevantnom čase vzťahovali len na výkon exekúcie a spôsoby výkonu exekúcie, nie na zriaďovanie exekučného záložného práva ako zabezpečovacieho opatrenia.“
+  *Poznámka:* Rozhodnutie sa týka znenia do 31. 5. 2014; od 1. 6. 2014 § 64 výslovne vyžaduje aj primeranosť hodnoty zabezpečeného majetku vymáhanej povinnosti.
+
 ### § 65 — Kombinácia spôsobov exekúcie
 
 > **§ 65**
@@ -236,6 +248,11 @@ Ustanovenie rieši súbeh viacerých pohľadávok vymáhaných zrážkami zo mzd
 Z druhej tretiny, ktorá je vyhradená výlučne prednostným pohľadávkam, má absolútnu prioritu výživné bez ohľadu na poradie — až po jeho uspokojení sa uplatní poradie medzi ostatnými prednostnými pohľadávkami. Zákon ďalej rieši aj vnútorné poradie medzi viacerými pohľadávkami výživného v prípade nedostatočnej sumy — prioritu má bežné (aktuálne splatné) výživné všetkých oprávnených pred nedoplatkami za minulé obdobia, a ak by ani na bežné výživné nepostačovala celá suma, rozdelí sa pomerne medzi oprávnených podľa výšky ich nárokov. Ide o osobitne prepracovaný mechanizmus chrániaci aktuálnu výživu maloletých a iných oprávnených pred umorovaním starých nedoplatkov na ich úkor.
 
 Odsek 3 stanovuje všeobecné pravidlo poradia — rozhodujúci je deň doručenia príkazu na začatie exekúcie platiteľovi mzdy; pri súbehu viacerých príkazov doručených v ten istý deň majú príslušné pohľadávky rovnaké poradie a pri nedostatku prostriedkov sa uspokojujú pomerne.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/2/2016](https://obcan.justice.sk/content/public/item/29ddbdec-7e9c-4883-a6e8-6b1de8285c34) — 28. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-2-2016.md)
+  > „Nemožno súhlasiť s tvrdením žalobcu, že aj keď v tomto smere chýba v zákone o rodine výslovná právna úprava, vo všeobecnosti je v práve akceptovaná zásada, že čiastočná úhrada má byť určená na splnenie dlhu najskôr splatného. Uvedená zásada platí v záväzkovo občiansko-právnych veciach, avšak nie je možné ju uplatňovať pri výživnom v zmysle Zákona o rodine, čomu zodpovedá aj právna úprava ustanovujúca vymáhanie výživného exekúciou“
 
 ### § 73 — Zrážky nad rámec zákona so súhlasom povinného
 

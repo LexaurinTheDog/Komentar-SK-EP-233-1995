@@ -604,6 +604,12 @@ Procesne je návrh koncipovaný ako plne elektronické podanie do elektronickej 
 
 Zákon koncentruje agendu exekučného konania na jediný súd v Slovenskej republike — Okresný súd Banská Bystrica — čo predstavuje výraznú odchýlku od bežných pravidiel miestnej príslušnosti a je výsledkom reformy, ktorá zaviedla centralizované elektronické exekučné konanie. Kauzálna (vecná aj miestna) príslušnosť jediného súdu sleduje zjednotenie rozhodovacej praxe, zrýchlenie a plnú elektronizáciu agendy bez ohľadu na bydlisko či sídlo účastníkov, keďže komunikácia prebieha takmer výlučne elektronickými prostriedkami (porov. § 48 ods. 7).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Ndc/3/2019](https://www.nsud.sk/data/att/6b0/527837.472265.pdf) — 14. 3. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Ndc-3-2019.md)
+  > „Z uvedeného je zrejmé, že postup Okresného súdu Humenné, ktorý prípisom z 20. decembra 2018 postúpil predmetnú exekučnú vec s poukazom na ust. § 49 Exekučného poriadku Okresnému súdu Banská Bystrica ako súdu kauzálne príslušnému, nebol správny, na-koľko exekučné konanie tu začalo ešte pred účinnosťou právnej úpravy upravujúcej kauzálnu príslušnosť Okresného súdu Banská Bystrica na exekučné konanie.“
+  *Poznámka:* Kauzálna príslušnosť Okresného súdu Banská Bystrica platí od 1. 4. 2017; na exekučné konania začaté skôr sa nevzťahuje.
+
 ### § 50 — Začatie exekučného konania
 
 > **§ 50**

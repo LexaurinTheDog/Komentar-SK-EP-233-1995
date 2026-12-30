@@ -52,6 +52,13 @@ Po právoplatnom schválení príklepu nasleduje ďalšia fáza exekúcie predaj
 
 Odsek 2 stanovuje procesnú prekluzívnu hranicu — po skončení rozvrhového pojednávania už nemožno uplatniť nárok na vyššiu sumu, než akú si veriteľ prihlásil. Ide o ochranu stability rozvrhu a predvídateľnosti uspokojenia ostatných veriteľov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Oboer/4/2018](https://www.nsud.sk/data/att/933/512671.ddf0bd.pdf) — 27. 5. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Oboer-4-2018.md)
+  > „Na doplnenie dovolací súd poukazuje na uznesenie Najvyššieho súdu SR zo dňa 12.10.2010, sp. zn. 5Cdo/191/2009, z ktorého vyplýva, že uskutočneniu nového rozvrhového pojednávania v zmysle ust. § 154 Exekučného poriadku nebráni prekážka veci právoplatne rozhodnutej, ak rozvrh výťažku vykonaný na rozvrhovom pojednávaní nebol súdom schválený, resp. tento bol zamietnutý. Keďže v danom prípade bol rozvrh výťažku vykonaný na rozvrhovom pojednávaní schválený súdom prvej inštancie, dovolací súd dospel k názoru, že súdny exekútor nemohol uskutočniť nové rozvrhové pojednávanie, pokiaľ nebol existujúci rozvrh výťažku vykonaný na rozvrhovom pojednávaní súdom právoplatne zamietnutý. Inými slovami, kým nie je rozvrh výťažku vykonaný na rozvrhovom pojednávaní súdom zamietnutý, súdny exekútor nemôže vykonať nový rozvrh výťažku.“
+- *NSS SR* [2Asan/17/2020](https://obcan.justice.sk/content/public/item/9215bc2c-ba93-4a1b-a799-43421c7f4d23) — 16. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Asan-17-2020.md)
+  > „Z vykonaného dokazovanie má kasačný súd za preukázané, že sťažovateľ nevytýčil termín rozvrhového pojednávania v zmysle § 154 Exekučného poriadku po doručení právoplatného a vykonateľného uznesenia o schválení príklepu súdom pri vykonaní exekúcie predajom nehnuteľností. Podľa predloženého spisového materiálu táto povinnosť sťažovateľovi vznikla dňom vrátenia poslednej doručenky o zaslaní právoplatného a vykonateľného uznesenia o schválení príklepu osobám uvedeným v § 137 Exekučného poriadku.“
+
 ### § 155 — Poradie a spôsob úhrady nárokov na rozvrhovom pojednávaní
 
 > **§ 155**
@@ -304,6 +311,13 @@ Odsek 4 ukladá okresnému úradu povinnosť zapísať zriadenie záložného pr
 **Výklad:**
 
 Zriadené exekučné záložné právo pôsobí aj voči tretím osobám, ktoré nehnuteľnosť nadobudnú po jeho vzniku — ustanovenie výslovne umožňuje, aby sa následná exekúcia predajom takto zaťaženej nehnuteľnosti viedla priamo proti neskoršiemu nadobúdateľovi, bez potreby nového exekučného titulu proti nemu. Ide o typický prejav vecnoprávnej (in rem) povahy záložného práva — sleduje vec bez ohľadu na zmenu vlastníka.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/80/2019](https://obcan.justice.sk/content/public/item/79cb9348-b0ad-4323-af7c-5126c25ea184) — 25. 2. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-80-2019.md)
+  > „K dovolateľom nastolenej otázke, teda či je za nadobúdateľa nehnuteľnosti (na ktorej bolo zriadené exekučné záložné právo) potrebné v zmysle ust. § 169 EP považovať aj manžela, ktorý po vyporiadaní BSM nadobudol túto nehnuteľnosť do výlučného vlastníctva, dovolací súd uvádza, že nejde o otázku, ktorá by dovolacím súdom nebola riešená. NS SSR v rozsudku 6Cz/41/1970 (R 34/1971) zo dňa 10.07.1970, ktorým bolo judikované, že v prípade zániku práv a povinností na strane jedného z bezpodielových spoluvlastníkov (či už na základe dohody alebo súdneho rozhodnutia) preberajúci spoluvlastník nenadobúda práva a povinnosti k žiadnej inej nehnuteľnosti ani k jej konkrétne určenej časti, pretože nemôže nadobúdať práva a povinnosti k tomu, čo už bolo predmetom jeho bezpodielových spoluvlastníckych práv a povinností.“
+- *NS SR* [7Cdo/134/2016](https://www.nsud.sk/data/att/0a8/571329.599052.pdf) — 28. 6. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-134-2016.md)
+  > „Ani prípadným určením práva spoluvlastníctva žalobcov nedôjde k zmene právneho postavenia dovolateľky v rámci hmotného práva, keď ustanovenie § 169 Exekučného poriadku (už vyššie zmieneného zákona č. 233/1995 Z. z.) umožňuje vykonať exekúciu v prípade zriadenia exekučného záložného práva aj voči neskoršiemu nadobúdateľovi (priamo zo zákona).“
 
 ### § 170 — Podmienka vlastníctva povinného
 

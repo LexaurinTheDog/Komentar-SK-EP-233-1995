@@ -78,6 +78,11 @@ Zákon pripúšťa taxatívne vymedzené výnimky — vedeckú, pedagogickú, li
 
 Porušenie zákazu nezlučiteľnosti má vážne dôsledky — podľa § 16 ods. 2 písm. i) je jedným z dôvodov, pre ktorý komora navrhne ministrovi odvolanie exekútora z funkcie, ak mu po vymenovaní nezanikol pracovný pomer, prípadne ak taký pomer vznikol dodatočne, alebo ak podniká či je členom orgánu obchodnej spoločnosti alebo družstva.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2MCdo/16/2011](https://obcan.justice.sk/content/public/item/d899bdac-42fa-4e6f-a2a3-9fecc7e9294e) — 31. 10. 2012, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2MCdo-16-2011.md)
+  > „Nezlučiteľnosť činnosti (funkcie) súdneho exekútora s pracovným pomerom (a inými) vyplývajúca z § 4 Exekučného poriadku predstavuje záruku, že súdny exekútor svoju činnosť spočívajúcu v nútenom výkone súdnych a iných rozhodnutí bude vykonávať nezávisle a nestranne v zmysle § 3 Exekučného poriadku. Inými slovami, súdny exekútor vykonávaním činnosti, ktorá je nezlučiteľná s pracovným pomerom, môže oprávnene vyvolať pochybnosti o jeho nestrannosti a nezaujatosti vo vzťahu k účastníkom exekučného konania. Skutočnosť, že súdny exekútor bol zamestnancom účastníka exekučného konania (v danom prípade oprávnenej), je okolnosťou vylučujúcou ho z vykonávania exekúcie podľa § 30 ods. 1 Exekučného poriadku, ktorú je v zmysle § 30 ods. 3 Exekučného poriadku povinný bezodkladne oznámiť súdu (III. ÚS 322/2010).“
+
 ### § 5 — Verejný činiteľ a výkon verejnej moci
 
 > **§ 5**

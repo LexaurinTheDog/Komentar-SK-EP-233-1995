@@ -16,6 +16,11 @@
 
 > „Nezlučiteľnosť činnosti (funkcie) súdneho exekútora s pracovným pomerom (a inými) vyplývajúca z § 4 Exekučného poriadku predstavuje záruku, že súdny exekútor svoju činnosť spočívajúcu v nútenom výkone súdnych a iných rozhodnutí bude vykonávať nezávisle a nestranne v zmysle § 3 Exekučného poriadku. Inými slovami, súdny exekútor vykonávaním činnosti, ktorá je nezlučiteľná s pracovným pomerom, môže oprávnene vyvolať pochybnosti o jeho nestrannosti a nezaujatosti vo vzťahu k účastníkom exekučného konania.“
 
+**K § 4 — Nezlučiteľnosť funkcie exekútora:**
+
+> „Nezlučiteľnosť činnosti (funkcie) súdneho exekútora s pracovným pomerom (a inými) vyplývajúca z § 4 Exekučného poriadku predstavuje záruku, že súdny exekútor svoju činnosť spočívajúcu v nútenom výkone súdnych a iných rozhodnutí bude vykonávať nezávisle a nestranne v zmysle § 3 Exekučného poriadku. Inými slovami, súdny exekútor vykonávaním činnosti, ktorá je nezlučiteľná s pracovným pomerom, môže oprávnene vyvolať pochybnosti o jeho nestrannosti a nezaujatosti vo vzťahu k účastníkom exekučného konania. Skutočnosť, že súdny exekútor bol zamestnancom účastníka exekučného konania (v danom prípade oprávnenej), je okolnosťou vylučujúcou ho z vykonávania exekúcie podľa § 30 ods. 1 Exekučného poriadku, ktorú je v zmysle § 30 ods. 3 Exekučného poriadku povinný bezodkladne oznámiť súdu (III. ÚS 322/2010).“
+
 ## Citované v komentári
 
 - § 3 — Nezávislosť a nestrannosť exekútora — [01-prva-druha-cast-a.md](../01-prva-druha-cast-a.md)
+- § 4 — Nezlučiteľnosť funkcie exekútora — [01-prva-druha-cast-a.md](../01-prva-druha-cast-a.md)

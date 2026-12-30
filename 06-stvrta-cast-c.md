@@ -251,6 +251,11 @@ Ak prebieha konanie o určenie vlastníctva k nehnuteľnosti a povinnému bola v
 
 Široký okruh subjektov, ktorým sa upovedomenie doručuje (spoluvlastníci, nositelia vecných a predkupných práv, spoločenstvo vlastníkov bytov alebo správca domu, viaceré orgány verejnej správy), odráža význam a dosah tohto zásahu — dotýka sa nielen povinného, ale často aj tretích osôb s právami k nehnuteľnosti alebo verejnoprávnym záujmom na evidencii a daňových povinnostiach. Vyvesenie na úradnej tabuli exekútora až do vydania dražobnej vyhlášky zabezpečuje priebežnú verejnú dostupnosť informácie o prebiehajúcej exekúcii.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/12/2022](https://obcan.justice.sk/content/public/item/792c2736-6443-4e36-b23f-4213b49d7dae) — 4. 10. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-12-2022.md)
+  > „Disciplinárny senát zdôrazňuje, že § 137 ods. 1 Exekučného poriadku neupravuje začiatok procesu uspokojenia pohľadávky predajom nehnuteľností. Disciplinárne obvinená tento proces začala už vykonaním úkonov podľa § 135 ods. 1 Exekučného poriadku, a teda bolo povinná v tomto začatom procese pokračovať.“
+
 ### § 136 — Vykonanie dražby, poradie a odvolanie súhlasu
 
 > **§ 136**
@@ -351,6 +356,15 @@ Termín dražby možno určiť až po vyčíslení najnižšieho podania podľa 
 Zákonom predpísaný taxatívny obsah dražobnej vyhlášky je mimoriadne podrobný a plní viacero funkcií súčasne: informačnú (identifikácia nehnuteľnosti, cena, čas a miesto dražby, obhliadka), platobno-procesnú (výška a spôsob zloženia zábezpeky, spôsob úhrady najvyššieho podania) a prekluzívno-upozorňovaciu — viaceré písmená (j, k, l) obsahujú výzvy spojené s upozornením na následky nesplnenia, ktoré majú preventívny charakter voči neskorším sporom o rozsah nárokov alebo platnosť práv neprihlásených do dražby.
 
 Osobitne významné je upozornenie na zánik predkupného práva udelením príklepu (písm. m) — nositelia predkupného práva ho môžu uplatniť výlučne účasťou na dražbe ako dražitelia, nie mimo nej, čo je významným obmedzením oproti bežnému výkonu predkupného práva mimo exekučného konania. Rovnako dôležité je pravidlo o prechode závad na vydražiteľa (písm. g, h) — tie, ktoré neboli zohľadnené v najnižšom podaní, prechádzajú na vydražiteľa bez zápočtu a musí ich strpieť, kým zápočtové závady sa už premietli do zníženej ceny.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/1/2022](https://obcan.justice.sk/content/public/item/11bcfebc-3a8b-45db-b2c7-19ddbe4736f7) — 12. 10. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-1-2022.md)
+  > „Ustanovenie § 140 Exekučného poriadku je vcelku jednoznačne koncipované ako „výsledkové“ a teda vyplýva z neho povinnosť exekútora určiť termín dražby tak, aby nepripadol na skorší ako tridsiaty deň od posledného dňa lehoty určenej osobitným predpisom na uverejňovanie údajov v Obchodnom vestníku. Bolo teda povinnosťou disciplinárne obvineného zabezpečiť zverejnenie dražobnej vyhlášky tak, aby bola uvedená lehota zachovaná. Pokiaľ táto lehota zachovaná nebola [teda pokiaľ došlo (hoci aj z dôvodov mimo sféry vplyvu disciplinárne obvineného) k neskoršiemu zverejneniu v Obchodnom vestníku] mal disciplinárne obvinený predmetnú dražbu zrušiť a určiť nový termín tak, aby bola naplnená uvedená podmienka stanovená ustanovením“
+- *NS SR* [1VObdo/2/2020](https://obcan.justice.sk/content/public/item/5742a6c1-6550-470c-ae6d-eaa5b0e2986f) — 27. 4. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1VObdo-2-2020.md)
+  > „Dobromyseľnosť nadobúdateľov je pritom nevyhnutnou podmienkou toho, aby vlastníctvo bolo nadobudnuté aj od nevlastníka. Táto dobromyseľnosť je súčasne aj zvýraznená vo všetkých zákonných ustanoveniach, ktoré výslovne umožňujú nadobudnutie vlastníctva od nevlastníka“
+  >
+  > „Z toho vyplýva, že pre nadobudnutie vlastníctva od nevlastníka v zásade nepostačuje samotná dobromyseľnosť nadobúdateľa, že získal vlastníctvo k veci, ale musí ísť o taký prípad dobromyseľnosti, s ktorou je takáto možnosť explicitne normatívne spojená.“
 
 ### § 141 — Doručenie a zverejnenie dražobnej vyhlášky
 
@@ -487,6 +501,14 @@ Vecné posúdenie námietok patrí súdu a robí sa spoločne s rozhodnutím o (
 Na rozdiel od dražby hnuteľných vecí je udelenie príklepu pri nehnuteľnosti podmienené následným súdnym schválením — ide o dodatočnú kontrolnú poistku vzhľadom na väčší majetkový a spoločenský význam nehnuteľnosti, prípadne aj s ohľadom na vznesené námietky podľa § 147, o ktorých súd rozhoduje práve v rámci tohto rozhodnutia. Zákon stanovuje pevnú tridsaťdňovú lehotu súdu od doručenia žiadosti exekútora, doloženej príslušnými podkladmi.
 
 Rozhodnutie súdu sa doručuje oprávnenému, povinnému, vydražiteľovi a namietajúcim, čím sa im umožňuje reagovať prípadným opravným prostriedkom. Až právoplatné rozhodnutie súdu o príklepe smeruje na zápis do katastra nehnuteľností spolu so zápisnicou o udelení príklepu — týmto sa formálne dovŕšuje evidenčná stránka prechodu vlastníctva.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/101/2021](https://obcan.justice.sk/content/public/item/7d33979d-4c7e-4593-a594-8c6e96ec35d7) — 31. 5. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-101-2021.md)
+  > „Uvedené uznesenie najvyššieho súdu potom zakladá v zásade i ten právny názor, podľa ktorého neexistencia vlastníckeho práva povinného k predmetu dražby v čase udelenia príklepu sa nepovažuje za prekážku nadobudnutia vlastníckeho práva v prospech vydražiteľa, ktorý v súlade so zákonom zaplatil najvyššie podanie a bol mu súdom schválený príklep udelený súdnym exekútorom, a to z dôvodu, že ide o nadobudnutie vlastníckeho práva rozhodnutím štátneho orgánu, t. j. ide o „privilegovaný" spôsob nadobudnutia vlastníckeho práva, ktorý je osobitne chránený pred nárokom pôvodného skutočného vlastníka vydraženej veci.“
+- *NS SR* [1Sžr/22/2013](https://obcan.justice.sk/content/public/item/c64a1ac9-1682-4b6a-9499-860fb7a853bc) — 18. 2. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-22-2013.md)
+  > „Odvolací súd nespochybňuje, že vlastnícke právo k nehnuteľnostiam nadobudnuté v dražbe nepodlieha procesu vkladového konania s konštitutívnymi účinkami, ale, že sa zapisuje do katastra nehnuteľností záznamom, ktorý má deklaratórne účinky. Treba však zdôrazniť, že aj tento proces je zákonom upravený. Udelenie príklepu musí byť v súlade so zákonom a podlieha schváleniu príslušným exekučným súdom.“
+  *Poznámka:* Najvyšší súd tu rozhodoval ako odvolací súd v správnom súdnictve.
 
 ### § 149 — Neschválenie príklepu a pokračovanie dražby
 
