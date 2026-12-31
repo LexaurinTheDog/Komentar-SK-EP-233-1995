@@ -463,6 +463,10 @@ Toto ustanovenie je nosným prechodným pravidlom k samotnej rajonizačnej refor
 - *NS SR* [3Oboer/1/2017](https://obcan.justice.sk/content/public/item/fb030ef1-24a6-4f99-87ab-f277c476db72) — 28. 9. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Oboer-1-2017.md)
   > „Zároveň dovolací súd uvádza, že vzhľadom na prechodné ustanovenie § 243h ods. 1 Exekučného poriadku sa na exekučné konania začaté do 31. marca 2017 nevzťahuje ustanovenie § 202 ods. 4 Exekučného poriadku v znení účinnom od 1. apríla 2017. Ustanovenie § 202 ods. 4 Exekučného poriadku v znení účinnom od 1. apríla 2017 vylučuje podanie dovolania a dovolania generálneho prokurátora výlučne v exekučných konaniach, ktoré začali od 1. apríla 2017.“
 
+**Časová súvislosť s odkladom exekúcie.** V exekúcii EX 421/2016 súd ešte v júli 2017 posudzoval odklad podľa skoršieho § 56 ods. 1 a 2. Potvrdenie o podaní daňového priznania a obsah dovolania podľa súdu neosvedčili podmienky odkladu. Ide o príklad použitia staršej úpravy v prebiehajúcom konaní. Ústavný súd samostatne nevykladal § 243h (body 2 a 22 až 24).
+
+*Ústavný súd SR, uznesenie zo dňa 17. 1. 2018, [I. ÚS 9/2018](https://www.ustavnysud.sk/docDownload/86cd6a5b-0ee3-4f7f-a576-0a16989c91cb).*
+
 ### § 243i — Žiadosť o udelenie poverenia v starých konaniach
 
 > **§ 243i**

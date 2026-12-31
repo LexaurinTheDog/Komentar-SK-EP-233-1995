@@ -447,6 +447,20 @@ Právne účinky nastávajú už samotným vydaním upovedomenia (odsek 2) — p
 
 Osobitnú pozornosť venuje zákon dôvodu podľa písm. d) — „sociálnej“ žiadosti fyzickej osoby o odklad pre prechodné nepriaznivé postavenie. Odsek 3 stanovuje strop tejto formy odkladu na tri mesiace od podania žiadosti, pričom dlhšie obdobie je možné len so súhlasom oprávneného. Odsek 4 zamedzuje zneužívaniu tohto inštitútu — na žiadosť sa neprihliadne pri jej opakovaní, pri už doručenej dražobnej vyhláške (teda v pokročilom štádiu speňažovania majetku) alebo ak už bolo povinnému povolené splácať nárok v splátkach (kde funkciu ochrany povinného už plní iný, konkurujúci mechanizmus podľa § 61g).
 
+<a name="judex-61h"></a>
+
+**Kým o návrhu na odklad nebolo rozhodnuté.** Povinný napadol dovolaním rozsudok krajského súdu č. k. 41Cob/26/2019-551 a požiadal o odklad vykonateľnosti. Okresný súd pri rozhodovaní o sťažnosti proti zamietnutiu návrhu na zastavenie exekúcie odmietol predvídať, ako dovolanie dopadne. Samotné podanie dovolania ani súčasná žiadosť o odklad podľa neho nebránili výkonu titulu. Sťažnosť zamietol.
+
+*Okresný súd Banská Bystrica, uznesenie z 10. júla 2020, [7Ek/1283/2019](https://obcan.justice.sk/content/public/item/c57263b5-9e3c-4cc8-81e7-8ee786a748e2), ECLI:SK:OSBB:2020:6119344412.5, výroky I a II a body 1, 15 a 16.*
+
+V bode 16 súd vysvetlil rozdiel medzi žiadosťou a rozhodnutím o nej. Ak dovolací súd po začatí exekúcie odloží vykonateľnosť titulu, upovedomenie o odklade exekúcie vydáva podľa odseku 1 písm. h) exekútor.
+
+**Porovnanie ujmy na oboch stranách.** O dvanásť dní neskôr najvyšší súd odložil vykonateľnosť toho istého rozsudku do rozhodnutia o dovolaní. Zohľadnil prebiehajúcu exekúciu aj to, že účinky skoršieho odkladu exekúcie pominuli. Ujmu, ktorú by dovolateľovi spôsobil výkon rozhodnutia, považoval za väčšiu než ujmu, ktorú by odklad mohol spôsobiť žalobcovi.
+
+*NS SR, uznesenie z 22. júla 2020, [2Obdo/65/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=124073), ECLI:SK:NSSR:2020:6113210455.1, výrok a body 6 až 8.*
+
+O neskoršom zrušení titulu pozri [§ 61k](#judex-61k).
+
 ### § 61i — Všeobecné účinky odkladu exekúcie
 
 > **§ 61i**
@@ -531,6 +545,30 @@ Odklad ako automatický dôsledok podania návrhu je oslabený v troch prípadoc
 - *NS SR* [9Cdo/265/2021](https://obcan.justice.sk/content/public/item/8f5ab06b-7aaf-4b31-9d47-3fa8c2331250) — 17. 8. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-265-2021.md)
   > „Ani v prípade, že by splnenie takto uloženej povinnosti zo strany žalovaného nebolo možné z dôvodu nedostatku súčinnosti tretej osoby, táto situácia by sa neprejavila ako nedostatok materiálnej vykonateľnosti rozhodnutia, ale prípadne v rámci exekučného konania, kde by zakladala právo žalovaného brániť sa proti výkonu rozhodnutia podaním návrhu na zastavenie exekúcie pre následnú nemožnosť splnenia uloženej povinnosti (§ 61k ods. 1 písm. d) zákon č. 233/1995 Z.z. Exekučný poriadok v znení neskorších predpisov).“
 
+<a name="judex-61k"></a>
+
+**Čo sa zmenilo po podaní prvého návrhu?** Okresný súd v inej veci odmietol v rámci exekúcie znova hodnotiť dôkazy a právne závery napadnuté dovolaním. V bode 17 doplnil, že ak by dovolací súd titul neskôr zrušil alebo zmenil, povinný môže podať ďalší návrh. Pri jeho posúdení treba podľa odseku 3 odlíšiť novú skutočnosť od opakovania pôvodných námietok.
+
+*Okresný súd Banská Bystrica, uznesenie z 16. októbra 2019, [7Ek/1309/2018](https://obcan.justice.sk/content/public/item/ef95cdeb-adc7-46ef-9460-dcab2fb76bdb), ECLI:SK:OSBB:2019:6118331137.4, výrok I a body 13 až 17.*
+
+Vo veci opísanej pri [§ 61h](#judex-61h) možno porovnať dočasný odklad vykonateľnosti s následným zrušením titulu. Zrušenie titulu je podľa odseku 1 písm. b) dôvodom na zastavenie exekúcie. Ďalší postup exekučného súdu z týchto rozhodnutí nevyplýva.
+
+**Rozhodnutie o dovolaní.** V septembri najvyšší súd pod tou istou spisovou značkou rozsudok krajského súdu zrušil a vec mu vrátil. Dôvodom bola chyba pri posúdení premlčania časti uplatnených nárokov. Pri júlovom rozhodovaní o odklade súd túto otázku ešte nerozhodol.
+
+*NS SR, uznesenie z 24. septembra 2020, [2Obdo/65/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123579), ECLI:SK:NSSR:2020:6113210455.2, výrok a body 39 až 44.*
+
+**Samostatné výroky po vrátení veci.** Po novom posúdení súd zastavil exekúciu v celom rozsahu a samostatne zamietol návrh podľa písmena d). V bode 39 zaradil dve úhrady po vzniku titulu a pred podaním návrhu na vykonanie exekúcie pod § 61k ods. 1 písm. a). Výrok I a bod 41 uvádzajú § 61 ods. 1 písm. a). Na § 61k ods. 1 písm. a) výslovne odkazuje aj bod 31 uznesenia o sťažnosti z 5. novembra 2020.
+
+*Okresný súd Banská Bystrica, uznesenie zo dňa 8. 7. 2020, [34Ek/1382/2018](https://obcan.justice.sk/content/public/item/7b15b1f7-0b02-44e0-9acc-6f878fe5aa71), ECLI:SK:OSBB:2020:6118340494.4.*
+
+**Preukázanie totožnosti splneného dlhu.** Sudca pri zamietnutí sťažnosti vychádzal z dvoch vkladov po 50 000 eur na účet oprávneného. Ručiteľ pri nich označil ručenie aj konkrétnu notársku zápisnicu. Platby po splatnosti tak súd priradil k vymáhanému záväzku a za dôvod zastavenia považoval jeho zánik splnením.
+
+*Okresný súd Banská Bystrica, uznesenie zo dňa 5. 11. 2020, [34Ek/1382/2018](https://obcan.justice.sk/content/public/item/7c8c8c16-bd1c-4b8d-8cf5-ff8f4a51f507), ECLI:SK:OSBB:2020:6118340494.5.*
+
+**Skutočný dôvod zastavenia exekúcie.** Exekúcia sa zastavila pre splnenie povinnosti podľa odseku 1 písm. a). Úvahu o materiálnej nevykonateľnosti titulu ústavný súd v bode 22.1 čítal ako odpoveď na námietku subsidiarity ručenia. Okresný súd na nej nezaložil rozhodnutie podľa písmena d). V bode 31 ústavný súd tiež odlíšil včas tvrdené splnenie od neskoršieho odkazu na rozsudok, ktorý okresný súd použil iba podporne. Sťažovateľ vo vzťahu k času jeho predloženia porušenie koncentrácie nenamietal.
+
+*Ústavný súd SR, uznesenie zo dňa 9. 11. 2021, [I. ÚS 435/2021](https://www.ustavnysud.sk/docDownload/85172257-52dd-48e5-8386-74e37dcd5328).*
+
 ### § 61l — Rozhodovanie o návrhu na zastavenie exekúcie
 
 > **§ 61l**
@@ -550,6 +588,10 @@ Odklad ako automatický dôsledok podania návrhu je oslabený v troch prípadoc
 Ustanovenie upravuje procesný postup súdu pri rozhodovaní o návrhoch na zastavenie exekúcie, ktoré mu boli predložené exekútorom podľa § 61k ods. 5. Prioritné vybavovanie sa vzťahuje na návrhy s odkladným účinkom a na dva osobitné prípady bez odkladného účinku (neodkladné opatrenie/zabezpečenie dôkazu a nepeňažná exekúcia s osvedčením) — teda práve na návrhy, kde je rýchlosť rozhodnutia procesne najnaliehavejšia. Pojednávanie sa nenariaďuje obligatórne, súd má však možnosť pred rozhodnutím nariadiť vypočutie určitej osoby, ak to považuje za potrebné pre zistenie skutkového stavu.
 
 Odsek 3 stanovuje binárny výsledok konania — buď súd exekúciu zastaví a súčasne rozhodne o trovách vrátane ich výšky, alebo návrh zamietne. Osobitnú pozornosť venuje zákon prípadu, keď súd návrh zamietne výlučne pre oneskorenosť, hoci vecný dôvod zastavenia existuje — v takom prípade sa povinnému priznáva samostatné hmotnoprávne právo domáhať sa vrátenia plnenia žalobou voči oprávnenému, čím sa kompenzuje strata procesnej možnosti napriek existencii vecného nároku. Odsek 4 ukladá doručenie rozhodnutia všetkým trom subjektom konania a odsek 5 pripúšťa odvolanie špecificky proti zastaveniu z dôvodu neprípustnosti uznania/výkonu cudzieho exekučného titulu podľa § 61k ods. 1 písm. c).
+
+**Návrh na zastavenie exekúcie a osoba oprávneného.** Podľa bodov 12 až 15 povinný môže spochybniť, či nastala skutočnosť, od ktorej oprávnený odvodzuje prevod práva priznaného v titule. Súd ju musí skutkovo aj právne vyhodnotiť. Odlišná je námietka, že právo nemalo byť v pôvodnom konaní priznané označenému poškodenému. Ústavný súd pripomenul výnimočné prípady vrátane nedostatku právomoci pri nulitnom titule. V posudzovanej veci zásah do rozhodnutia exekučného súdu nebol opodstatnený.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 5. 2024, [I. ÚS 259/2024](https://www.ustavnysud.sk/docDownload/ec56b9da-e8d1-47a9-b0ac-bfcc01f1b71c).*
 
 ### § 61m — Späťvzatie návrhu na zastavenie exekúcie
 
@@ -621,6 +663,10 @@ Procesne odsek 2 umožňuje aj čiastočné zastavenie (na návrh oprávneného 
 Ustanovenie upravuje riadny, „úspešný“ spôsob konca exekučného konania — na rozdiel od zastavenia (kde nárok zostáva formálne či fakticky neuspokojený) tu ide o situáciu, keď bol vymáhaný nárok vrátane trov exekúcie splnený (dobrovoľne povinným) alebo vymožený (exekútorom). V oboch prípadoch exekútor vydá upovedomenie o ukončení exekúcie.
 
 Odsek 2 ukladá exekútorovi povinnosť pripojiť konečné vyúčtovanie s troma kľúčovými údajmi — výškou vymoženej pohľadávky oprávneného, výškou jeho vymožených trov a výškou vymožených trov exekútora, čo dáva účastníkom transparentný prehľad o výsledku a nákladovosti konania. Odsek 3 fixuje okamih formálneho skončenia konania na doručenie upovedomenia súdu — obdobne ako pri zastavení exekúcie exekútorom podľa § 61n ods. 5, aj tu je rozhodujúci moment doručenia príslušnému súdu, nie samotné vydanie upovedomenia.
+
+**Zastavenie konania o návrhu po ukončení exekúcie.** Kým súd rozhodoval o sťažnosti povinnej, exekútor mu doručil upovedomenie o ukončení exekúcie. Súd preto zastavil konanie o návrhu na zastavenie exekúcie vrátane konania o sťažnosti. Samotná exekúcia sa skončila už predtým. Vysvetlenie, prečo podanie dovolania spolu so žiadosťou o odklad nepostačovalo na zastavenie exekúcie, uviedol súd pre úplnosť.
+
+*Okresný súd Banská Bystrica, uznesenie z 28. januára 2021, [12Ek/812/2020](https://obcan.justice.sk/content/public/item/9da88dfa-b3cb-4af7-af26-7543b8cf50f4), ECLI:SK:OSBB:2021:6120293184.3, výrok I a body 6 a 10 až 15.*
 
 ### § 61p — Zrušenie úkonov po ukončení exekúcie
 

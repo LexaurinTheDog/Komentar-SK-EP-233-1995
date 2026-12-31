@@ -14,7 +14,7 @@ Vyťažených bolo 57 judikatúrnych téz z 47 miestnych rozhodnutí.
 
 ### [§ 2 — Postavenie exekútora a exekučná činnosť](01-prva-druha-cast-a.md)
 
-- *NS SR* [2MCdo/20/2011](judikatura/NS-SR-2MCdo-20-2011.md) ([plný text](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911)) — 18. 12. 2012, rozsudok, citovaná pasáž
+- *NS SR* [2MCdo/20/2011](judikatura/NS-SR-2MCdo-20-2011.md) ([plný text](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911)) — 18. 12. 2012, uznesenie, citovaná pasáž
   > „Okrem principiálneho rozdielu medzi povahou dražby v rámci exekučného konania, konanej súdnym exekútorom ako vykonávateľom verejnej moci (§ 2 Exekučného poriadku) pod dozorom exekučného súdu (§ 148 Exekučného poriadku), je podstatný rozdiel v zákonnej úprave.“
   >
   > „Dovolací súd len pre úplnosť uvádza, že nie je možné porovnávať dobrovoľnú dražbu s dražbou konanou v rámci exekúcie, ktorú vykonáva exekútor ako štátom splnomocnená osoba (§ 2 Exekučného poriadku) a to pod kontrolou súdu (§ 148 Exekučného poriadku).“
@@ -99,6 +99,7 @@ Vyťažených bolo 57 judikatúrnych téz z 47 miestnych rozhodnutí.
 ### [§ 96 — exekučný príkaz na účet v banke, doručenie a odblokovanie účtu](05-stvrta-cast-b.md)
 
 - *NS SR* [8Cdo/190/2018](judikatura/NS-SR-8Cdo-190-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/301b6a72-9edd-4d5e-80b3-f69b86e632e6)) — 29. 4. 2020, rozsudok, citovaná pasáž
+  **Zrušený rozsudok.** Ústavný súd SR nálezom II. ÚS 468/2020 z 25. februára 2021 (výrok 2, body 49 až 52) rozsudok zrušil a vec vrátil najvyššiemu súdu. Poddlžnícku žalobu mohol podať iba oprávnený. Exekútor však uplatnil vlastný nárok na náhradu škody. Po zabezpečení majetku povinného a doručení exekučného príkazu banke mohol v tomto prípade legitímne očakávať odmenu. Súdy mali posúdiť jeho nárok na náhradu ušlého zisku tak, ako ho vymedzil v žalobe.
   > „Žalobca okrem vymedzenia konania žalovanej, ktorá mala porušiť svoje povinnosti, aké jej ukladajú ustanovenia § 95 ods. 3, § 96 ods. 3 a § 97 Exekučného poriadku (porovnaj str. 2, ods. 3, 5 a 6 žaloby), teda povinnosti, ktoré pre banku vyplývajú z procesného predpisu, v dôsledku porušenie ktorých sa oprávnený môže na všeobecnom súde banky domáhať, aby mu banka zaplatila sumu, na ktorú by mal právo, keby banka postupovala správne (poddlžnícka žaloba), žiadnym spôsobom nevymedzuje, v čom podľa neho má spočívať škoda ako majetková ujma vyjadriteľná v peniazoch, ktorá spočíva v zmenšení majetkového stavu poškodeného v porovnaní k časovému medzníku, keď došlo k škodlivej udalosti.“
 - *NSS SR* [31D/4/2022](judikatura/NSS-SR-31D-4-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/6ccdf016-b7e6-4c69-9fdc-d7de15ac1495)) — 7. 2. 2023, rozhodnutie, citovaná pasáž
   > „To aj napriek tomu, že § 96 ods. 1 Exekučného poriadku vydanie exekučného príkazu bez rozhodnutia exekučného súdu o zamietnutí návrhu na zastavenie exekúcie nepripúšťa.“
@@ -145,6 +146,7 @@ Vyťažených bolo 57 judikatúrnych téz z 47 miestnych rozhodnutí.
 ### [§ 154 — Rozvrhové pojednávanie](07-stvrta-cast-d.md)
 
 - *NS SR* [2Oboer/4/2018](judikatura/NS-SR-2Oboer-4-2018.md) ([plný text](https://www.nsud.sk/data/att/933/512671.ddf0bd.pdf)) — 27. 5. 2020, uznesenie, citovaná pasáž
+  **Zrušené uznesenie.** Ústavný súd SR nálezom I. ÚS 442/2022 z 23. februára 2023 (výrok 2, body 43 až 46 a 49 až 50) uznesenie zrušil a vec vrátil najvyššiemu súdu. Sťažovateľka napadla rozvrh výťažku ako celok. Dovolací súd preto nemohol posúdiť prípustnosť dovolania len ako spor o trovy exekúcie. Ústavný súd nerozhodol, či treba vykonať nové rozvrhové pojednávanie.
   > „Na doplnenie dovolací súd poukazuje na uznesenie Najvyššieho súdu SR zo dňa 12.10.2010, sp. zn. 5Cdo/191/2009, z ktorého vyplýva, že uskutočneniu nového rozvrhového pojednávania v zmysle ust. § 154 Exekučného poriadku nebráni prekážka veci právoplatne rozhodnutej, ak rozvrh výťažku vykonaný na rozvrhovom pojednávaní nebol súdom schválený, resp. tento bol zamietnutý. Keďže v danom prípade bol rozvrh výťažku vykonaný na rozvrhovom pojednávaní schválený súdom prvej inštancie, dovolací súd dospel k názoru, že súdny exekútor nemohol uskutočniť nové rozvrhové pojednávanie, pokiaľ nebol existujúci rozvrh výťažku vykonaný na rozvrhovom pojednávaní súdom právoplatne zamietnutý. Inými slovami, kým nie je rozvrh výťažku vykonaný na rozvrhovom pojednávaní súdom zamietnutý, súdny exekútor nemôže vykonať nový rozvrh výťažku.“
 - *NSS SR* [2Asan/17/2020](judikatura/NSS-SR-2Asan-17-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/9215bc2c-ba93-4a1b-a799-43421c7f4d23)) — 16. 12. 2021, rozsudok, citovaná pasáž
   > „Z vykonaného dokazovanie má kasačný súd za preukázané, že sťažovateľ nevytýčil termín rozvrhového pojednávania v zmysle § 154 Exekučného poriadku po doručení právoplatného a vykonateľného uznesenia o schválení príklepu súdom pri vykonaní exekúcie predajom nehnuteľností. Podľa predloženého spisového materiálu táto povinnosť sťažovateľovi vznikla dňom vrátenia poslednej doručenky o zaslaní právoplatného a vykonateľného uznesenia o schválení príklepu osobám uvedeným v § 137 Exekučného poriadku.“
@@ -219,6 +221,9 @@ Vyťažených bolo 57 judikatúrnych téz z 47 miestnych rozhodnutí.
   >
   > „Z citovaného zákonného ustanovenia jednoznačne vyplýva, že v rozhodnej dobe bol teda disciplinárne obvinený ako exekútor oprávnený podať exekučnému súdu návrh na uloženie poriadkovej pokuty tretej osobe.“
 - *NSS SR* [31D/10/2023](judikatura/NSS-SR-31D-10-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/b4b07296-a23d-448c-8c53-d894c45f0954)) — 9. 1. 2024, rozhodnutie, citovaná pasáž
+
+  **Zrušený výrok o disciplinárnom opatrení.** NSS SR v rozhodnutí sp. zn. 31D/17/2023 z 23. apríla 2024 (ECLI:SK:NSSSR:2024:9623200493.1, výrok a bod 23) pri uložení súhrnného disciplinárneho opatrenia zrušil výrok o disciplinárnom opatrení v rozhodnutí č. k. 31 D 10/2023-94 a rozhodnutia, ktoré tým stratili podklad. Citovaná pasáž sa týka rozsahu zisťovania údajov podľa § 42 ods. 6 Exekučného poriadku. Zrušenie výroku o opatrení samo osebe nevyvracia záver o porušení tejto povinnosti. Ďalší vývoj sankcie zachytáva [karta rozhodnutia](judikatura/NSS-SR-31D-10-2023.md).
+
   > „disciplinárne obvinená tým, že zisťovala údaje o bankových účtoch manželky povinného … teda inej osoby než povinného, zavinene porušila § 42 ods. 6 Exekučného poriadku.“
   >
   > „Podľa názoru disciplinárneho súdu vzhľadom na povahu porušenej povinnosti a jej opakovanie je škodlivosť konania disciplinárne obvinenej zvýšená, keďže samotné nezákonné priznanie postavenia povinného (v exekučných konaniach) inej osobe ako je povinný uvedený v poverení na vykonanie exekúcie predstavuje dostatočný právny základ pre uznanie disciplinárne obvinenej za vinnú zo závažného disciplinárneho previnenia podľa § 220 ods. 2 Exekučného poriadku.“
