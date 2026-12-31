@@ -31,6 +31,7 @@ Odsek 4 rieši dôsledky nečinnosti exekútora: ak v stanovenej lehote nevydá 
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [8Cdo/190/2018](https://obcan.justice.sk/content/public/item/301b6a72-9edd-4d5e-80b3-f69b86e632e6) — 29. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-190-2018.md)
+  **Zrušený rozsudok.** Ústavný súd SR nálezom II. ÚS 468/2020 z 25. februára 2021 (výrok 2, body 49 až 52) rozsudok zrušil a vec vrátil najvyššiemu súdu. Poddlžnícku žalobu mohol podať iba oprávnený. Exekútor však uplatnil vlastný nárok na náhradu škody. Po zabezpečení majetku povinného a doručení exekučného príkazu banke mohol v tomto prípade legitímne očakávať odmenu. Súdy mali posúdiť jeho nárok na náhradu ušlého zisku tak, ako ho vymedzil v žalobe.
   > „Žalobca okrem vymedzenia konania žalovanej, ktorá mala porušiť svoje povinnosti, aké jej ukladajú ustanovenia § 95 ods. 3, § 96 ods. 3 a § 97 Exekučného poriadku (porovnaj str. 2, ods. 3, 5 a 6 žaloby), teda povinnosti, ktoré pre banku vyplývajú z procesného predpisu, v dôsledku porušenie ktorých sa oprávnený môže na všeobecnom súde banky domáhať, aby mu banka zaplatila sumu, na ktorú by mal právo, keby banka postupovala správne (poddlžnícka žaloba), žiadnym spôsobom nevymedzuje, v čom podľa neho má spočívať škoda ako majetková ujma vyjadriteľná v peniazoch, ktorá spočíva v zmenšení majetkového stavu poškodeného v porovnaní k časovému medzníku, keď došlo k škodlivej udalosti.“
 - *NSS SR* [31D/4/2022](https://obcan.justice.sk/content/public/item/6ccdf016-b7e6-4c69-9fdc-d7de15ac1495) — 7. 2. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-4-2022.md)
   > „To aj napriek tomu, že § 96 ods. 1 Exekučného poriadku vydanie exekučného príkazu bez rozhodnutia exekučného súdu o zamietnutí návrhu na zastavenie exekúcie nepripúšťa.“
@@ -571,6 +572,10 @@ Odsek 5 rieši kolíziu medzi viacerými exekútormi vedúcimi exekúciu voči t
 Odsek 6 napokon vylučuje odkladný účinok námietok povinného proti upovedomeniu o začatí exekúcie vo vzťahu k vykonaniu súpisu — podanie námietok teda samo osebe nebráni tomu, aby exekútor v súpise pokračoval, čím sa predchádza účelovému blokovaniu exekúcie samotným podaním námietok.
 
 ---
+
+**Vec tretej osoby v súpise z roku 1998.** Podľa bodov 19 a 22 až 24 krajský súd samotné spísanie vecí nepatriacich povinnému nepovažoval za nesprávny úradný postup. Prihliadol na možnosť vylúčenia vecí z exekúcie podľa vtedajšej úpravy. Samostatne skúmal príčinnú súvislosť s neskoršou škodou.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 21. 6. 2018, [3Co/100/2017](https://obcan.justice.sk/content/public/item/323d7cec-3609-482e-ac7f-f3231e3f03d0), ECLI:SK:KSKE:2018:7706206559.1.*
 
 ### § 121 — zabezpečenie spísaných vecí
 

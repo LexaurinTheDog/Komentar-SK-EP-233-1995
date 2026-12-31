@@ -1,5 +1,7 @@
 # NS SR 2Oboer/4/2018
 
+**Zrušené uznesenie.** Ústavný súd SR nálezom I. ÚS 442/2022 z 23. februára 2023 (výrok 2, body 43 až 46 a 49 až 50) uznesenie zrušil a vec vrátil najvyššiemu súdu. Sťažovateľka napadla rozvrh výťažku ako celok. Dovolací súd preto nemohol posúdiť prípustnosť dovolania len ako spor o trovy exekúcie. Ústavný súd nerozhodol, či treba vykonať nové rozvrhové pojednávanie. K otázke nového rozvrhu v bode 33 citovaného uznesenia treba odlíšiť ďalší procesný vývoj. Podľa uznesenia Ústavného súdu SR PLs. ÚS 86/2024 z 25. septembra 2024 (úvod, body 6 až 9 a výrok 1) najvyšší súd po vrátení vecí obe dovolania znova odmietol. Proti uzneseniam sp. zn. 2Oboer/2/2023 a 2Oboer/6/2023 z 31. januára 2024 smerovali ďalšie ústavné sťažnosti, ktoré ústavný súd spojil na spoločné konanie. Uznesením o spojení nerozhodol o dôvodnosti sťažností. [I. ÚS 442/2022](https://www.ustavnysud.sk/docDownload/9e4530d8-6a51-444c-99f2-265b428e9489).
+
 | | |
 |---|---|
 | Súd | Najvyšší súd Slovenskej republiky |

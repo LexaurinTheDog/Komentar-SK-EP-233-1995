@@ -55,9 +55,14 @@ Odsek 2 stanovuje procesnú prekluzívnu hranicu — po skončení rozvrhového 
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [2Oboer/4/2018](https://www.nsud.sk/data/att/933/512671.ddf0bd.pdf) — 27. 5. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Oboer-4-2018.md)
+  **Zrušené uznesenie.** Ústavný súd SR nálezom I. ÚS 442/2022 z 23. februára 2023 (výrok 2, body 43 až 46 a 49 až 50) uznesenie zrušil a vec vrátil najvyššiemu súdu. Sťažovateľka napadla rozvrh výťažku ako celok. Dovolací súd preto nemohol posúdiť prípustnosť dovolania len ako spor o trovy exekúcie. Ústavný súd nerozhodol, či treba vykonať nové rozvrhové pojednávanie.
   > „Na doplnenie dovolací súd poukazuje na uznesenie Najvyššieho súdu SR zo dňa 12.10.2010, sp. zn. 5Cdo/191/2009, z ktorého vyplýva, že uskutočneniu nového rozvrhového pojednávania v zmysle ust. § 154 Exekučného poriadku nebráni prekážka veci právoplatne rozhodnutej, ak rozvrh výťažku vykonaný na rozvrhovom pojednávaní nebol súdom schválený, resp. tento bol zamietnutý. Keďže v danom prípade bol rozvrh výťažku vykonaný na rozvrhovom pojednávaní schválený súdom prvej inštancie, dovolací súd dospel k názoru, že súdny exekútor nemohol uskutočniť nové rozvrhové pojednávanie, pokiaľ nebol existujúci rozvrh výťažku vykonaný na rozvrhovom pojednávaní súdom právoplatne zamietnutý. Inými slovami, kým nie je rozvrh výťažku vykonaný na rozvrhovom pojednávaní súdom zamietnutý, súdny exekútor nemôže vykonať nový rozvrh výťažku.“
 - *NSS SR* [2Asan/17/2020](https://obcan.justice.sk/content/public/item/9215bc2c-ba93-4a1b-a799-43421c7f4d23) — 16. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Asan-17-2020.md)
   > „Z vykonaného dokazovanie má kasačný súd za preukázané, že sťažovateľ nevytýčil termín rozvrhového pojednávania v zmysle § 154 Exekučného poriadku po doručení právoplatného a vykonateľného uznesenia o schválení príklepu súdom pri vykonaní exekúcie predajom nehnuteľností. Podľa predloženého spisového materiálu táto povinnosť sťažovateľovi vznikla dňom vrátenia poslednej doručenky o zaslaní právoplatného a vykonateľného uznesenia o schválení príklepu osobám uvedeným v § 137 Exekučného poriadku.“
+
+**Postup po schválení príklepu (§ 154 ods. 1).** Súd schválil príklep v decembri 2006. Podľa skutku prevzatého v dovolacom uznesení exekútor neuskutočnil rozvrhové pojednávanie, na ktoré mal predvolať vydražiteľa a ďalšie zákonom určené osoby. Namiesto rozvrhu vrátil v roku 2007 celý výťažok vydražiteľovi. Ide o opis porušenia povinnosti pri vtedajšom postupe v konkrétnej exekúcii.
+
+*NS SR, uznesenie zo dňa 13. 4. 2021, [2Tdo/23/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172571), ECLI:SK:NSSR:2021:1515010608.1.*
 
 ### § 155 — Poradie a spôsob úhrady nárokov na rozvrhovom pojednávaní
 
@@ -72,6 +77,10 @@ Odsek 2 stanovuje procesnú prekluzívnu hranicu — po skončení rozvrhového 
 Základnou funkciou rozvrhového pojednávania je určiť poradie, v akom sa jednotlivé prihlásené nároky uspokoja, a spôsob ich úhrady — kritériá poradia bližšie rozvádza nasledujúci § 157.
 
 Odsek 2 obsahuje osobitnú poučovaciu povinnosť exekútora smerom k oprávnenému alebo veriteľovi pohľadávky na výživnom pre maloleté dieťa, ak je pravdepodobné, že výťažok predaja prevýši uspokojované pohľadávky (§ 157 ods. 4) — v takom prípade má takáto osoba možnosť žiadať osobitné rozhodnutie podľa zákona upravujúceho výživné, aby sa jej nárok zabezpečil aj do budúcna. Ide o zvýšenú ochranu výživného nezaopatreného dieťaťa v rámci rozvrhového konania.
+
+**Poradie a spôsob úhrady.** V prípade opísanom v uznesení exekútor po dražbe neurčil poradie ani spôsob úhrady nárokov. Výťažok vrátil vydražiteľovi a povinná spoločnosť tak stratila možnosť uhradiť z neho svoje dlhy. Rozhodnutie ukazuje následok vynechania tejto fázy. Neurčuje poradie jednotlivých veriteľov v danom rozvrhu.
+
+*NS SR, uznesenie zo dňa 13. 4. 2021, [2Tdo/23/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172571), ECLI:SK:NSSR:2021:1515010608.1.*
 
 ### § 156 — Rozdeľovaná podstata
 
@@ -128,6 +137,10 @@ Odsek 4 napokon pamätá na prebytok — ak výťažok prevyšuje všetky uspoko
   >
   > „V čase, ktorým navrhovateľ ohraničil skutok 2, tak nebola splnená podmienka na výplatu výťažku predaja povinnému 1., pretože ešte neboli uhradené pohľadávky všetkým oprávneným.“
   *Poznámka:* Rozhodnutie vychádza zo znenia § 157 ods. 4 účinného do 31. marca 2017, ktoré je obsahovo zhodné s platným znením.
+
+**Výťažok a jeho zvyšok podľa dobovej úpravy.** Pri porovnaní odsekov 1 a 4 je podstatné, že povinnému mal pripadnúť prípadný zvyšok po uspokojení pohľadávok. Exekútor však vrátil vydražiteľovi celú sumu bez rozvrhu. Sumu škody uvedenú v trestnom rozsudku preto nemožno bez ďalšieho považovať za výpočet zvyšku, ktorý by po riadnom rozvrhu dostal povinný.
+
+*NS SR, uznesenie zo dňa 13. 4. 2021, [2Tdo/23/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172571), ECLI:SK:NSSR:2021:1515010608.1.*
 
 ### § 158 — Vospolné záložné právo
 
@@ -277,6 +290,10 @@ Odsek 3 ukladá exekútorovi následnú povinnosť — po zastavení exekúcie m
 
 - *NS SR* [1Obdo/34/2018](https://www.nsud.sk/data/att/16f/531336.c83697.pdf) — 29. 1. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Obdo-34-2018.md)
   > „Exekučné záložné právo, zriadené podľa § 167 zák. č. 233/1995 Z. z. (Exekučný poriadok) na základe exekučného príkazu, je výlučne procesným zabezpečovacím inštitútom pre potreby exekučného konania. Po zastavení exekučného konania podľa § 167 ods. 3 Exekučného poriadku je exekútor poverený vykonaním exekúcie povinný do 7 dní od zastavenia exekúcie oznámiť príslušnému okresnému úradu (katastrálnemu odboru) zrušenie exekučného záložného práva. Následne zrušené exekučné záložné právo nemôže mať vplyv na poradie záložných práv v konkurze a nie je zabezpečovacím právom v zmysle § 8 ZKR.“
+
+**Rozhoduje postup zriadenia záložného práva.** Najvyšší súd pri posudzovaní zabezpečenia v konkurze vychádzal z toho, že exekučné záložné právo na nehnuteľnosti vzniká v exekučnom konaní. Záložné právo zriadené správcom dane samostatným rozhodnutím preto neposudzoval podľa rovnakého režimu (body 36 a 37).
+
+*Najvyšší súd SR, uznesenie zo dňa 1. 8. 2018, [7Sžk/14/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136012), ECLI:SK:NSSR:2018:8014200698.1.*
 
 ### § 168 — Postup exekútora pri zriaďovaní záložného práva a doručovanie exekučného príkazu
 

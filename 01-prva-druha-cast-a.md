@@ -36,7 +36,7 @@ Odsek 2 otvára priestor pre ďalšiu činnosť exekútora nad rámec exekučnej
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2MCdo/20/2011](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911) — 18. 12. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2MCdo-20-2011.md)
+- *NS SR* [2MCdo/20/2011](https://obcan.justice.sk/content/public/item/4aefb082-288f-4ddc-ac27-5ca879c6c911) — 18. 12. 2012, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2MCdo-20-2011.md)
   > „Okrem principiálneho rozdielu medzi povahou dražby v rámci exekučného konania, konanej súdnym exekútorom ako vykonávateľom verejnej moci (§ 2 Exekučného poriadku) pod dozorom exekučného súdu (§ 148 Exekučného poriadku), je podstatný rozdiel v zákonnej úprave.“
   >
   > „Dovolací súd len pre úplnosť uvádza, že nie je možné porovnávať dobrovoľnú dražbu s dražbou konanou v rámci exekúcie, ktorú vykonáva exekútor ako štátom splnomocnená osoba (§ 2 Exekučného poriadku) a to pod kontrolou súdu (§ 148 Exekučného poriadku).“

@@ -369,6 +369,9 @@ Procesné podmienky poskytovania súčinnosti (odseky 12 – 13) kladú dôraz n
   > „Z citovaného zákonného ustanovenia jednoznačne vyplýva, že v rozhodnej dobe bol teda disciplinárne obvinený ako exekútor oprávnený podať exekučnému súdu návrh na uloženie poriadkovej pokuty tretej osobe.“
   *Poznámka:* Rozhodnutie vychádza zo znenia § 42 ods. 15 účinného do 31. 3. 2023, ktoré na ukladanie poriadkovej pokuty tretej osobe odkazovalo na § 40 ods. 3 a 4.
 - *NSS SR* [31D/10/2023](https://obcan.justice.sk/content/public/item/b4b07296-a23d-448c-8c53-d894c45f0954) — 9. 1. 2024, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-10-2023.md)
+
+  **Zrušený výrok o disciplinárnom opatrení.** NSS SR v rozhodnutí sp. zn. 31D/17/2023 z 23. apríla 2024 (ECLI:SK:NSSSR:2024:9623200493.1, výrok a bod 23) pri uložení súhrnného disciplinárneho opatrenia zrušil výrok o disciplinárnom opatrení v rozhodnutí č. k. 31 D 10/2023-94 a rozhodnutia, ktoré tým stratili podklad. Citovaná pasáž sa týka rozsahu zisťovania údajov podľa § 42 ods. 6 Exekučného poriadku. Zrušenie výroku o opatrení samo osebe nevyvracia záver o porušení tejto povinnosti. Ďalší vývoj sankcie zachytáva [karta rozhodnutia](judikatura/NSS-SR-31D-10-2023.md).
+
   > „disciplinárne obvinená tým, že zisťovala údaje o bankových účtoch manželky povinného … teda inej osoby než povinného, zavinene porušila § 42 ods. 6 Exekučného poriadku.“
   >
   > „Podľa názoru disciplinárneho súdu vzhľadom na povahu porušenej povinnosti a jej opakovanie je škodlivosť konania disciplinárne obvinenej zvýšená, keďže samotné nezákonné priznanie postavenia povinného (v exekučných konaniach) inej osobe ako je povinný uvedený v poverení na vykonanie exekúcie predstavuje dostatočný právny základ pre uznanie disciplinárne obvinenej za vinnú zo závažného disciplinárneho previnenia podľa § 220 ods. 2 Exekučného poriadku.“
@@ -526,11 +529,21 @@ Dôsledky nepodania alebo neúspechu žaloby sú zrkadlové (odsek 6) — ak zly
 - <a name="jud-us-f427aca5-c8bb-41bb-8e2a-9851fd822d27"></a>*ÚS SR* [III. ÚS 429/2022](https://www.ustavnysud.sk/docDownload/f427aca5-c8bb-41bb-8e2a-9851fd822d27#page=4) — 2022-10-11, bod 14, s. 4 · [karta rozhodnutia](judikatura/US-SR-2022-3.US.429.2022.2.md) · Historická citácia. Overte rozhodné znenie predpisu ([Slov-Lex ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/1995/233/20211201.html#paragraf-45)).
   > „Účelom normy obsiahnutej v § 45 ods. 1 Exekučného poriadku nie je definovať podmienky vzniku akéhokoľvek nároku.“
 
+  **Vznik pohľadávky a neskorší exekučný titul.** Pri návrhu na zastavenie exekúcie nebolo možné určiť okamih vzniku nároku na náhradu škody len podľa času vydania exekučného titulu. Ústavný súd spojil vznik pohľadávky so spôsobením škody a rozhodnutiu o jej priznaní pripísal deklaratórny význam. Okresný súd mal osobitne posúdiť, či poškodený mohol pohľadávku uplatniť v konkurze a ako sa prípadné neuplatnenie prejavilo na jej vymáhateľnosti. [Body 14–17, s. 4–5](https://www.ustavnysud.sk/docDownload/f427aca5-c8bb-41bb-8e2a-9851fd822d27#page=4)
+
 **Výklad:**
 
 Exekučný titul je hmotnoprávnym aj procesným základom celej exekúcie — bez neho niet exekúcie. Základnou kategóriou je vykonateľné súdne rozhodnutie (odsek 1), no zákon vedome pripúšťa širokú škálu ďalších titulov (odsek 2), aby exekučný poriadok pokryl celú šírku vykonateľných aktov vznikajúcich mimo súdneho konania — unijné rozhodnutia, cudzie exekučné tituly, notárske zápisnice so súhlasom s vykonateľnosťou (tzv. exekučné notárske zápisnice), rozhodcovské nálezy, rozhodnutia o dedičstve, akty verejnej správy vrátane blokov na pokutu, daňové a poistné výkazy nedoplatkov, ako aj procesné akty vzniknuté priamo v rámci samotnej exekúcie — upovedomenie o zastavení s výzvou na úhradu trov (písm. k)), právoplatné upovedomenie o uložení donucovacieho opatrenia (písm. l)) a upovedomenie o zastavení starej exekúcie s paušálnymi trovami (písm. m)). Posledné tri kategórie ukazujú, že sám exekučný poriadok generuje nové exekučné tituly z vlastných procesných aktov, čo zjednodušuje vymáhanie súvisiacich nárokov bez potreby nového súdneho konania.
 
 Osobitnú pozornosť si zasluhuje notárska zápisnica ako exekučný titul (odsek 2 písm. c)), ktorá je populárnym nástrojom zabezpečenia záväzkov v obchodnom aj spotrebiteľskom styku — vyžaduje sa vyznačenie oprávnenej a povinnej osoby, právneho dôvodu, predmetu a času plnenia a výslovný súhlas povinnej osoby s vykonateľnosťou priamo v zápisnici. Odsek 3 obsahuje dôležité obmedzenie chrániace slabšiu stranu — pri notárskej zápisnici o pôžičke alebo úvere (poskytnutí peňažných prostriedkov) sa exekúcia môže týkať len istiny a úrokov z omeškania, nikdy zmluvných pokút, čím sa bráni tomu, aby notárska zápisnica slúžila ako obchádzací nástroj na priame vymáhanie neprimeraných zmluvných sankcií bez súdneho preskúmania ich platnosti.
+
+**Výrok trestného rozsudku ako exekučný titul.** Podkladom vymáhania 297 000 eur bol rozsudok Okresného súdu Revúca sp. zn. 2T/117/2016 zo 7. júna 2017 (bod 2). Ústavný súd v bodoch 12 až 14 rozlíšil výhrady proti správnosti samotného titulu od skúmania jeho vykonateľnosti a toho, či právo z titulu prešlo alebo bolo prevedené na osobu, ktorá ho vymáha. V tejto veci nepovažoval postup exekučného súdu pri posudzovaní legitimácie za ústavne neudržateľný.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 5. 2024, [I. ÚS 259/2024](https://www.ustavnysud.sk/docDownload/ec56b9da-e8d1-47a9-b0ac-bfcc01f1b71c).*
+
+**Vznik dlhu a jeho neskoršia splatnosť.** Sudca odlíšil poskytnutie pôžičky od okamihu, keď ju mal dlžník vrátiť. Pri spísaní zápisnice už bola pôžička poskytnutá. Samotná okolnosť, že lehota na jej vrátenie ešte neuplynula, podľa bodu 37 neodôvodňovala záver o materiálnej nevykonateľnosti zápisnice.
+
+*Okresný súd Banská Bystrica, uznesenie zo dňa 3. 6. 2020, [34Ek/1382/2018](https://obcan.justice.sk/content/public/item/633806b3-0b2f-4de0-b322-9282c6d15164), ECLI:SK:OSBB:2020:6118340494.3.*
 
 ### § 46 — Potvrdenie o vykonateľnosti
 

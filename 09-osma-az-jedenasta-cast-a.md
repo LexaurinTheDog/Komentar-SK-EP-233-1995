@@ -18,6 +18,10 @@ Ustanovenie zakotvuje subsidiárnu (podpornú) aplikáciu Civilného sporového 
 
 Zákon výslovne vylučuje inštitúty, ktoré sú pre sporové konanie typické, ale do exekučného konania systémovo nezapadajú: prostriedky procesného útoku a procesnej obrany, koncentráciu konania a intervenciu. Dôvodom je odlišná povaha exekučného konania, ktoré nie je konaním nachádzacím (nezisťuje sa v ňom sporný nárok), ale konaním vykonávacím, smerujúcim k faktickému vymoženiu už existujúceho exekučného titulu.
 
+**Nedoručené vyjadrenie povinného k sťažnosti.** Pri použití § 239 a nasl. CSP považoval ústavný súd doručenie vyjadrenia za vhodné. Oprávnený však už poznal tvrdenie o splnení dlhu a reagoval naň. Novú argumentáciu o jednostrannom zápočte okresný súd pri zastavení exekúcie nepoužil. Za týchto okolností nedoručenie vyjadrenia ústavný súd nepovažoval za porušenie práva na spravodlivý proces.
+
+*Ústavný súd SR, uznesenie zo dňa 9. 11. 2021, [I. ÚS 435/2021](https://www.ustavnysud.sk/docDownload/85172257-52dd-48e5-8386-74e37dcd5328).*
+
 ### § 201 — Obmedzenia v exekučnom konaní
 
 > **§ 201**
@@ -74,6 +78,10 @@ Odsek 5 kladie osobitný dôraz na odôvodnenosť zastavenia exekúcie: dôvod z
   > „V tomto prípade je Exekučný poriadok osobitným predpisom, ktorý napĺňa predikciu všeobecnej úpravy § 419 CSP, ktorý stanovuje prípustnosť dovolania proti rozhodnutiu odvolacieho súdu iba tam, kde to zákon pripúšťa.“
   >
   > „Ustanovenie § 202 ods. 4 Exekučného poriadku celkom jednoznačne a bezpodmienečne stanovuje, že dovolanie proti uzneseniu vydanému v exekučnom konaní, o ktoré v danej veci ide, nie je prípustné.“
+
+**Dôvod zastavenia vo výroku.** Sudca vytkol vyššiemu súdnemu úradníkovi, že vo výroku neuviedol zákonný dôvod zastavenia. V bode 38 upozornil na rozdielne následky jednotlivých dôvodov aj pre prípadnú prekážku rozhodnutej veci. Povinnosť podľa odseku 5 odlíšil od situácie, keď sa návrh na zastavenie zamieta.
+
+*Okresný súd Banská Bystrica, uznesenie zo dňa 3. 6. 2020, [34Ek/1382/2018](https://obcan.justice.sk/content/public/item/633806b3-0b2f-4de0-b322-9282c6d15164), ECLI:SK:OSBB:2020:6118340494.3.*
 
 ### § 203 — Vypočutie
 
